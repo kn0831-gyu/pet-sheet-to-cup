@@ -1,5 +1,15 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>컵이 되기 전 · PET 압출</title>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>PET 알갱이에서 투명 컵까지 · PET 압출 공정</title>
+<meta name="description" content="PET 알갱이가 호퍼 투입·압출·냉각·양면 코팅·권취를 거쳐 투명 컵으로 성형되기까지, 생산라인을 직접 가동하고 조작하며 따라가는 인터랙티브 페이지입니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PET 알갱이에서 투명 컵까지">
+<meta property="og:description" content="PET 알갱이가 얇은 시트를 거쳐 투명 컵이 되기까지, 생산라인을 직접 가동하며 원료 배합·두께·장력을 체험하는 페이지입니다.">
+<meta property="og:url" content="https://kn0831-gyu.github.io/pet-sheet-to-cup/">
+<meta property="og:image" content="https://kn0831-gyu.github.io/pet-sheet-to-cup/01-production-line.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d181a'/%3E%3Cellipse cx='32' cy='16' rx='18' ry='4.5' fill='%239ee9cf' fill-opacity='.25' stroke='%23b5f9db' stroke-width='2.2'/%3E%3Cpath d='M14 16l6 34c2 4 22 4 24 0l6-34' fill='%2388d9c0' fill-opacity='.22' stroke='%23b5f9db' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M22 24l3 20' stroke='%23ffffff' stroke-opacity='.75' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0a1013;color:#e9f4ee;font-family:system-ui,"Malgun Gothic",sans-serif}main{min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;max-width:1560px;margin:auto;padding:clamp(20px,4vw,60px);position:relative;isolation:isolate}main:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 70% 50%,#243b3b 0%,#101b20 34%,#0a1013 69%)}header,footer{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#a4b9b2;font:11px ui-monospace,monospace;letter-spacing:.14em;min-height:44px}header{border-bottom:1px solid #314542}footer{border-top:1px solid #314542}.tag{color:#9ee9cf;display:flex;gap:10px;align-items:center}.dot{width:7px;height:7px;border-radius:50%;background:#a2edcc;box-shadow:0 0 15px #a2edcc}.layout{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:620px;gap:15px}.copy{z-index:1;animation:reveal .9s .12s both}.label{color:#a5e5ce;font-size:13px;letter-spacing:.14em;margin:0 0 22px}h1{font-size:clamp(42px,6.3vw,100px);line-height:1.09;letter-spacing:-.086em;margin:0;font-weight:760;word-break:keep-all}h1 span{display:block;color:#b9e4d7}.sub{max-width:350px;font-size:clamp(14px,1.5vw,17px);line-height:1.7;color:#a7bcb7;margin:24px 0 0;word-break:keep-all}.stage{position:relative;min-width:0;aspect-ratio:1.08;height:auto;display:grid;place-items:center;animation:reveal 1s both}.stage:before{content:"";position:absolute;inset:9% 7%;pointer-events:none;background:repeating-radial-gradient(ellipse at center,#52786e31 0 1px,transparent 1px 52px);mask-image:radial-gradient(ellipse,#000 15%,transparent 70%)}canvas{width:100%;height:100%;position:absolute;inset:0;touch-action:pan-y;cursor:grab}canvas:active{cursor:grabbing}.figure-label{position:absolute;top:13px;right:7px;margin:0;color:#9bbdb0;font:10px ui-monospace,monospace;letter-spacing:.14em;pointer-events:none}.controls{position:absolute;bottom:4px;right:6px;display:flex;align-items:center;gap:12px;color:#abc3ba;font-size:11px}.controls button{font:inherit;color:#e9f4ee;background:#152426;border:1px solid #547068;border-radius:99px;padding:9px 14px;cursor:pointer}.controls button:hover{background:#253b37}.controls button:focus-visible{outline:2px solid #9ee9cf;outline-offset:4px}@keyframes reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@media(max-width:720px){main{padding:18px 20px}.layout{grid-template-columns:1fr;min-height:0;gap:0;padding:27px 0 19px}.copy{padding-top:3px}h1{font-size:clamp(39px,9vw,60px)}.label{margin-bottom:13px}.sub{margin-top:13px}.stage{aspect-ratio:1.17;margin-top:8px}.figure-label{top:7px}header,footer{min-height:38px;font-size:9px}.controls{bottom:2px}.stage:before{inset:4%}}@media(prefers-reduced-motion:reduce){.copy,.stage{animation:none}}
 .layout{grid-template-columns:minmax(0,1.09fr) minmax(0,.91fr)}
@@ -650,32 +660,191 @@ html{scroll-behavior:smooth}
  #station-03 .chill-caption{margin-top:4px}
  #station-08 .form-sticky{padding-block:14px}
 }
-</style><style>.detail-nav-top .nav-meta{font-size:13px;color:#c9dfd4}.cd-ends{font-size:13px;color:#c9dfd4}@media(max-width:420px){.detail-nav-top .nav-meta,.cd-ends{font-size:13px}}</style></head>
-<body><main id="top"><header><span class="tag"><i class="dot"></i>PET / EXTRUSION</span></header>
+</style><style>.detail-nav-top .nav-meta{font-size:13px;color:#c9dfd4}.cd-ends{font-size:13px;color:#c9dfd4}@media(max-width:420px){.detail-nav-top .nav-meta,.cd-ends{font-size:13px}}</style>
+<style>
+/* Polish overrides: opening cues, overview dedup, live metrics, mobile layout & footer */
+.controls .cup-hint{display:inline;color:#9ebbb1;font-size:11px;letter-spacing:.02em}
+.gauge-label{justify-content:space-between}
+@media(min-width:761px){#line-overview .flow{display:none}}
+#line-overview .model-foot .foot-cup-link{color:#c7f3e0;font-weight:750;text-decoration:none;padding:4px 10px;border:1px solid #4d7067;border-radius:99px;background:#172b27;white-space:nowrap;transition:background .15s,border-color .15s}
+#line-overview .model-foot .foot-cup-link:hover{background:#25423a;border-color:#a5e8cb}
+#line-overview .model-foot .foot-cup-link:focus-visible{outline:2px solid #ffbd69;outline-offset:3px}
+#line-overview .flow .station-cup{display:flex;justify-content:flex-start;align-items:center;gap:7px;min-height:44px;padding:6px 9px;background:#19312d;border:1px solid #598577;border-radius:7px;color:#e8f8f0;text-decoration:none;text-align:left}
+#line-overview .flow .station-cup .station-num{flex:none;min-width:24px;padding:1px 3px;color:#ffbd69;font:780 10px ui-monospace,monospace;letter-spacing:.1em}
+#line-overview .flow .station-cup strong{font-size:12px;line-height:1.18;word-break:keep-all}
+.blend-link-badge{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;padding:5px 11px;border:1px solid #3c5b53;border-radius:99px;background:#152724;color:#bfd9cf;font-size:12px;line-height:1.3;word-break:keep-all}
+.blend-link-badge strong{color:#e8f8f0;font-variant-numeric:tabular-nums}
+.blend-link-badge .blend-recycled{color:#9de0ad}
+.cd-results{display:flex;align-items:baseline;gap:clamp(12px,2vw,24px);padding:2px 0 2px clamp(12px,2vw,24px);border-left:1px solid #456159}
+.cd-results .cd-result{padding:0;border:0}
+.cd-results .cd-speed output{color:#a8ebd0}
+#station-07 .station-view>g{transition:opacity .45s ease}
+#station-07.wind-out .station-view>g{transform:none;opacity:.86}
+#station-07 .wind-lab-cta .wind-handoff-btn[hidden]{display:none}
+#form-phase .end-row{display:block}
+.page-end{width:calc(100% - clamp(34px,8vw,116px));max-width:1080px;margin:0 auto 40px;padding-top:16px;border-top:1px solid #2b423e;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:#9eb9b0;font:12px/1.5 system-ui,"Malgun Gothic",sans-serif;letter-spacing:0}
+.page-end p{margin:0}.page-end strong{color:#d8efe5;font-weight:720}
+.page-end nav{display:flex;gap:14px;align-items:center}
+.page-end a{color:#bfe8d7;text-decoration:none;padding:6px 10px;border:1px solid #3f5e56;border-radius:7px;background:#142522;font-weight:700}
+.page-end a:hover{background:#223c36;border-color:#9bd8bc}
+.page-end a:focus-visible{outline:2px solid #ffbd69;outline-offset:3px}
+@media(max-width:600px){
+ .cd-inline{grid-template-columns:minmax(0,1fr)}
+ .cd-results{padding:10px 0 2px;border-left:0;border-top:1px solid #35504a;justify-content:space-between}
+}
+@media(max-width:530px){
+ .ex-svg-label{visibility:visible;font-size:17px}
+}
+@media(max-width:510px){
+ #station-01 .detail-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+ #station-01 #hopper-detail{grid-column:auto;height:clamp(180px,54vw,260px)}
+ #station-01 #sheet-word{font-size:clamp(22px,6vw,30px)}
+ #station-01 #sheet-preview{padding:12px}
+}
+@media(prefers-reduced-motion:reduce){#station-07 .station-view>g{transition:none}}
+</style>
+<style>
+/* v2 editorial & interactive engineering upgrades (hairline industrial system, no decorative clutter) */
+body{font-family:"Pretendard Variable",Pretendard,system-ui,"Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+#chapter-rail{position:fixed;top:0;left:0;right:0;z-index:60;background:#0a1114;border-bottom:1px solid #243835;transform:translateY(-100%);transition:transform .22s ease;pointer-events:none}
+#line-overview .line-meta{display:none}
+#chapter-rail.is-visible{transform:translateY(0);pointer-events:auto}
+#chapter-rail .rail-inner{max-width:1560px;margin:0 auto;padding:0 clamp(14px,3vw,48px);height:44px;display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:none}
+#chapter-rail .rail-inner::-webkit-scrollbar{display:none}
+#chapter-rail a{position:relative;flex:none;display:inline-flex;align-items:center;gap:5px;height:44px;padding:0 10px;color:#8faea3;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;transition:color .15s ease}
+#chapter-rail a .r-num{font:600 10px ui-monospace,monospace;color:#6e9487;font-variant-numeric:tabular-nums}
+#chapter-rail a:hover{color:#e3f5ed}
+#chapter-rail a[aria-current="location"]{color:#effbf5}
+#chapter-rail a[aria-current="location"] .r-num{color:#ffbd69}
+#chapter-rail a[aria-current="location"]::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:2px;background:#b5ebd4}
+#chapter-rail a:focus-visible{outline:2px solid #ffbd69;outline-offset:-3px}
+#chapter-rail .rail-sep{width:1px;height:14px;background:#29403c;margin:0 6px;flex:none}
+#chapter-rail .rail-top{margin-left:auto;color:#83a498;font-size:11px}
+#rail-progress{position:absolute;left:0;bottom:-1px;width:100%;height:1px;background:#9ee8c9;transform:scaleX(0);transform-origin:left;pointer-events:none}
+#line-overview,.station-section>.line-detail,#station-08{scroll-margin-top:54px}
+#tension-lab{scroll-margin-top:58px}
+
+/* Streamlined per-chapter top navigation: borderless typographic links so diagrams dominate */
+.station-section>.line-detail>.detail-nav.detail-nav-top,.form-chapter .detail-nav.detail-nav-top{margin:0 0 6px;padding:4px 0 8px;border-bottom:1px solid #243835}
+.station-section>.line-detail>.detail-nav.detail-nav-top a,.form-chapter .detail-nav.detail-nav-top a{min-height:36px;padding:4px 2px;border:0;border-radius:0;background:transparent;gap:8px;max-width:none;width:auto}
+.station-section>.line-detail>.detail-nav.detail-nav-top a:hover,.form-chapter .detail-nav.detail-nav-top a:hover{background:transparent;color:#fff}
+.station-section>.line-detail>.detail-nav.detail-nav-top a:hover .nav-label,.form-chapter .detail-nav.detail-nav-top a:hover .nav-label{text-decoration:underline;text-underline-offset:.24em}
+.detail-nav-top .nav-meta{display:inline;margin-right:6px;font-size:11px;color:#83a498;font-weight:600}
+.detail-nav-top .nav-label{display:inline;margin:0;font-size:13px;font-weight:650}
+.detail-top>.overview-return,.form-heading>.overview-return{min-height:38px;padding:5px 11px;font-size:13px;border-color:#44645b;background:#132320}
+.detail-top>.overview-return:hover,.form-heading>.overview-return:hover{border-color:#98d6bc;background:#1c332e}
+
+/* Overview footer live equipment readout */
+#line-overview .model-foot{gap:8px 14px;min-height:42px}
+#factory-readout{color:#c9e1d7;font-size:12px;font-weight:500;letter-spacing:0;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+#factory-readout strong{color:#ffbd69;font-weight:700;margin-right:6px;font-variant-numeric:tabular-nums}
+
+/* Stage 2 extruder precision controls (hairline-separated, matches Stage 3-4 grammar) */
+.ex-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:10px clamp(16px,2.8vw,34px);align-items:center;margin-top:12px;padding:12px 0 6px;border-top:1px solid #354e48}
+.ex-ctrl-item{min-width:0}
+.ex-ctrl-label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:13px;font-weight:700;color:#e3f4ec}
+.ex-ctrl-label output{font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#ex-temp-val{color:#ffbd69}
+#ex-rpm-val{color:#a8ebd0}
+.ex-ctrl-item input{width:100%;min-height:34px;display:block;margin:2px 0 0;cursor:pointer}
+#ex-temp{accent-color:#ffbd69}
+#ex-rpm{accent-color:#9de7c2}
+.ex-ctrl-item input:focus-visible{outline:2px solid #ffbd69;outline-offset:-3px;border-radius:6px}
+.ex-ctrl-ends{display:flex;justify-content:space-between;font-size:11px;color:#9bb8ae}
+.ex-readout{padding:2px 0 2px clamp(12px,2vw,22px);border-left:1px solid #3d5851;min-width:180px}
+.ex-readout-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:12px;color:#a7c3b8;line-height:1.55}
+.ex-readout-row strong{color:#edf8f2;font-weight:700;font-variant-numeric:tabular-nums}
+.ex-readout-row strong[data-state="warn"]{color:#ffbd69}
+.ex-readout-row strong[data-state="cool"]{color:#8fd9e8}
+.ex-readout-row .ex-recycled{color:#9de0ad}
+.ex-status-line{margin:4px 0 0;font-size:12px;color:#b7d1c6;line-height:1.45;word-break:keep-all}
+.blend-link-badge{display:none}
+
+/* Stage 5-6 interactive coating comparison lab (hairline technical strips, zero box bloat) */
+.coat-lab{margin-top:14px;padding-top:12px;border-top:1px solid #354e48}
+.coat-lab-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-bottom:10px}
+.coat-lab-head h4{margin:0;font-size:14px;font-weight:720;color:#e8f6ef;letter-spacing:-.01em}
+.coat-lab-head span{font-size:12px;color:#9db9af}
+.coat-lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px clamp(16px,3vw,36px)}
+.coat-test{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:center}
+.coat-test-svg{display:block;width:112px;height:96px;border-radius:6px;background:#0f1c1d;border:1px solid #2b4440}
+.coat-test-body{min-width:0}
+.coat-toggle{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:5px 12px;border:1px solid #587c72;border-radius:6px;background:#152825;color:#e8f7f0;font:650 13px/1.2 inherit;cursor:pointer;transition:background .15s,border-color .15s}
+.coat-toggle:hover{background:#1f3833}
+.coat-toggle:focus-visible{outline:2px solid #ffbd69;outline-offset:3px}
+.coat-toggle .ct-dot{width:7px;height:7px;border-radius:50%;background:#566f69;transition:background .15s}
+.coat-toggle[aria-pressed="true"][data-coat="silicone"]{border-color:#c99b62;color:#ffe4be}
+.coat-toggle[aria-pressed="true"][data-coat="silicone"] .ct-dot{background:#ffbd69}
+.coat-toggle[aria-pressed="true"][data-coat="antifog"]{border-color:#5ca7b0;color:#cef4f8}
+.coat-toggle[aria-pressed="true"][data-coat="antifog"] .ct-dot{background:#77d9e1}
+.coat-toggle .ct-state{font:600 11px ui-monospace,monospace;color:#9dbbb0}
+.coat-toggle[aria-pressed="true"] .ct-state{color:inherit;opacity:.85}
+.coat-test-desc{margin:7px 0 0;font-size:12.5px;line-height:1.5;color:#c2d7ce;word-break:keep-all}
+.coat-test-desc[data-warn="true"]{color:#ffbd69}
+#coat-cutaway .coat-off{opacity:.14;transition:opacity .2s ease}
+#coat-cutaway .coat-silicone-edge,#coat-cutaway .coat-antifog-edge{transition:opacity .2s ease}
+
+/* Stage 8 rotatable finished cup & live technical datasheet */
+#station-08[data-final="true"] #form-product{pointer-events:auto;cursor:grab;touch-action:pan-y}
+#station-08[data-final="true"] #form-product:active{cursor:grabbing}
+#form-drag-hint{position:absolute;z-index:3;right:7%;bottom:14px;color:#9ebdb2;font-size:11px;letter-spacing:.04em;opacity:0;pointer-events:none;transition:opacity .25s ease}
+#station-08[data-final="true"] #form-drag-hint{opacity:.9}
+.cup-spec-list{display:flex;flex-wrap:wrap;gap:10px 20px;margin:20px 0 0;padding:14px 0 0;border-top:1px solid #35504a}
+.cup-spec-list div{min-width:0}
+.cup-spec-list dt{font-size:11px;color:#8faea3;letter-spacing:.04em}
+.cup-spec-list dd{margin:2px 0 0;font-size:13px;font-weight:700;color:#e6f6ef;font-variant-numeric:tabular-nums}
+.cup-spec-mobile{display:none}
+.ref-license{margin:14px 0 2px;padding-top:11px;border-top:1px solid #2b4440;font-size:13px;color:#a7c3b8;line-height:1.55}
+.page-end .foot-sub{color:#87a69b;font-size:11px}
+
+@media(max-width:959px){
+ .cup-spec-mobile{display:none;margin:10px 0 0;padding:10px 0 0;border-top:1px solid #2b4440}
+ #station-08[data-final="true"] .cup-spec-mobile{display:flex;flex-wrap:wrap;gap:8px 18px}
+ #form-drag-hint{right:50%;transform:translateX(50%);bottom:10px}
+}
+@media(max-width:860px){
+ .ex-controls{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ex-readout{grid-column:1/-1;border-left:0;border-top:1px solid #2e4742;padding:8px 0 0;min-width:0}
+ .coat-lab-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ #chapter-rail .rail-inner{height:40px}
+ #chapter-rail a{height:40px;padding:0 8px;font-size:11px}
+ .ex-controls{grid-template-columns:minmax(0,1fr)}
+ .coat-test{grid-template-columns:92px minmax(0,1fr);gap:11px}
+ .coat-test-svg{width:92px;height:82px}
+ #factory-readout{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ #chapter-rail,#form-drag-hint,#coat-cutaway .coat-off{transition:none}
+}
+</style></head>
+<body><nav id="chapter-rail" aria-label="공정 빠른 이동"><div class="rail-inner"><a href="#line-overview" data-rail="overview"><span class="r-num">00</span>전체 라인</a><span class="rail-sep" aria-hidden="true"></span><a href="#station-01" data-rail="station-01"><span class="r-num">01</span>호퍼</a><a href="#station-02" data-rail="station-02"><span class="r-num">02</span>압출</a><a href="#station-03" data-rail="station-03"><span class="r-num">03~04</span>냉각</a><a href="#station-05" data-rail="station-05"><span class="r-num">05~06</span>코팅</a><a href="#station-07" data-rail="station-07"><span class="r-num">07</span>권취</a><a href="#station-08" data-rail="station-08"><span class="r-num">08</span>컵 성형</a><a class="rail-top" href="#top">↑ 오프닝</a></div><div id="rail-progress" aria-hidden="true"></div></nav><main id="top" tabindex="-1"><header><span class="tag"><i class="dot"></i>PET / EXTRUSION</span></header>
 <section class="layout" aria-label="컵이 되기 전">
-  <div class="stage"><canvas id="cup" role="img" aria-label="빛을 받으며 천천히 회전하는 투명 플라스틱 컵">투명 PET 컵</canvas><div class="controls"><button id="motion" type="button">회전 멈춤</button></div></div>
+  <div class="stage"><canvas id="cup" role="img" aria-label="빛을 받으며 천천히 회전하는 투명 플라스틱 컵">투명 PET 컵</canvas><div class="controls"><span class="cup-hint">드래그하여 회전</span><button id="motion" type="button">회전 멈춤</button></div></div>
   <div class="copy"><h1><span class="headline-line">이 컵이 나오기 전엔</span> <span class="headline-line headline-accent">어떤 모양이었을까?</span></h1>
   <div class="loading-beat" aria-hidden="true">
-    <div class="gauge-label"><output id="intro-percent">0%</output></div>
+    <div class="gauge-label"><span>잠시 후 전체 공정으로 이동</span><output id="intro-percent">0%</output></div>
     <div class="gauge-track"><div class="gauge-fill" id="intro-fill"></div></div>
   </div><a class="intro-jump" href="#line-overview">전체 공정 보기 <span aria-hidden="true">↓</span></a></div>
 </section></main><section id="process" tabindex="-1" class="process" aria-labelledby="line-title">
   <div class="overview-screen" id="line-overview"><div class="overview-heading-stack"><div class="line-meta"><a href="#top">↑ 오프닝</a></div>
   <h2 id="line-title" tabindex="-1">PET 시트 생산라인</h2>
-  <p class="line-intro">알갱이가 얇은 시트가 되어 롤에 감기기까지.</p></div><p id="overview-help" class="overview-hint">그림이나 아래 버튼의 <strong>01~07 번호</strong>를 누르면 해당 공정 설명으로 이동합니다.</p>
+  <p class="line-intro">알갱이가 얇은 시트가 되어 롤에 감기기까지.</p></div><p id="overview-help" class="overview-hint">장비나 <strong>01~07 번호</strong>를 누르면 해당 공정 설명으로 이동합니다.</p>
   <div class="line-model">
   <div class="model-top"><div class="model-tools"><button class="view-swap" id="factory-motion-toggle" type="button" aria-pressed="false" aria-controls="factory-model">▶ 생산라인 가동하기</button></div></div>
   <div class="factory-stage"><svg id="factory-model" aria-describedby="overview-help" viewBox="0 0 1080 290" aria-label="호퍼부터 롤 권취까지 이어진 생산라인 입체 도식"></svg><canvas id="layout-motion-layer" aria-hidden="true"></canvas></div>
-  <div class="model-foot"><span><i></i> T-DIE에서 나온 시트의 이동 방향</span><span id="model-screw-status">장비 또는 번호를 눌러 공정 보기</span></div>
+  <div class="model-foot"><span><i></i> 시트 이동 방향</span><span id="factory-readout">설비에 마우스를 올리면 공정 요약이 표시됩니다.</span><a class="foot-cup-link" href="#station-08">08 시트에서 컵으로 →</a><span id="model-screw-status">장비 또는 번호를 눌러 공정 보기</span></div>
 </div>
 
-<div class="flow" role="group" aria-label="공정별 설명으로 이동" aria-describedby="overview-help"><button class="station" type="button" aria-pressed="true" data-desc="신재와 재생 PET를 위쪽 두 호퍼에 따로 넣으면, 아래 메인 호퍼 한 곳으로 모여요."><small class="station-num">01</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h28v14L29 39v13h-6V39L12 26zM57 12h28v14L74 39v13h-6V39L57 26zM26 56v7h45v-7m-22 7v8"/><circle cx="22" cy="19" r="1"/><circle cx="30" cy="22" r="1"/><circle cx="68" cy="20" r="1"/><circle cx="75" cy="21" r="1"/></svg><strong>호퍼</strong></button>
-<button class="station" type="button" aria-pressed="false" data-desc="위의 은색 커버가 반투명해지면 내부가 보여요. 스크류는 제자리에서 돌고, PET는 T-DIE 쪽으로 이동해요."><small class="station-num">02</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="25" width="75" height="28" rx="4"/><path d="M14 39h66m-62-12 13 24m0-24 13 24m0-24 13 24m0-24 13 24m0-24 13 24M85 33h7v12h-7m-66-20v-7h11v7"/></svg><strong>가열 및 스크류</strong></button>
-<button class="station" type="button" aria-pressed="false" data-desc="녹은 PET가 넓고 얇은 틈으로 나오면서 판 모양으로 펼쳐져요."><small class="station-num">03</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 28h40l28-11v36L57 42H17zM17 35h40l28-15m-28 15 28 15m0-15h12"/></svg><strong>T-DIE</strong></button>
-<button class="station" type="button" aria-pressed="false" data-desc="뜨거운 PET가 회전하는 롤을 지나며 식어서 평평한 시트가 돼요."><small class="station-num">04</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="41" cy="23" r="11"/><circle cx="41" cy="46" r="11"/><circle cx="65" cy="45" r="11"/><path d="M10 35h31q11 0 14 9t11 13h24"/></svg><strong>냉각롤</strong></button>
-<button class="station" type="button" aria-pressed="false" data-desc="포갠 컵이 잘 빠지도록 컵 바깥쪽이 될 면에 실리콘을 발라요."><small class="station-num">05</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 48h80M43 19h14l-5 11h-4zM48 41l2-5 2 5a2 2 0 0 1-4 0z"/><circle cx="25" cy="54" r="6"/><circle cx="70" cy="54" r="6"/></svg><strong>1차 코팅</strong></button>
-<button class="station" type="button" aria-pressed="false" data-desc="첫 코팅을 말린 뒤 컵 안쪽이 될 면에 김서림 방지 코팅을 해요."><small class="station-num">06</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="19" width="68" height="36" rx="3"/><path d="M7 46h86m-61-6c-6-5 6-8 0-13m18 13c-6-5 6-8 0-13m18 13c-6-5 6-8 0-13"/></svg><strong>건조 · 2차 코팅</strong></button>
-<button class="station" type="button" aria-pressed="false" data-desc="완성된 시트를 커다란 롤에 감아요."><small class="station-num">07</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="57" cy="38" r="20"/><circle cx="57" cy="38" r="14"/><circle cx="57" cy="38" r="6"/><path d="M11 57h47m-29 4h56m-52 0v6m46-6v6"/></svg><strong>롤 권취</strong></button></div>
+<div class="flow" role="group" aria-label="공정별 설명으로 이동" aria-describedby="overview-help"><button class="station" type="button" aria-pressed="true" data-desc="신재와 재생 PET를 위쪽 두 호퍼에 따로 넣으면, 아래 메인 호퍼 한 곳으로 모입니다."><small class="station-num">01</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h28v14L29 39v13h-6V39L12 26zM57 12h28v14L74 39v13h-6V39L57 26zM26 56v7h45v-7m-22 7v8"/><circle cx="22" cy="19" r="1"/><circle cx="30" cy="22" r="1"/><circle cx="68" cy="20" r="1"/><circle cx="75" cy="21" r="1"/></svg><strong>호퍼</strong></button>
+<button class="station" type="button" aria-pressed="false" data-desc="스크류가 회전하며 열로 녹인 PET를 T-DIE 쪽으로 밀어냅니다."><small class="station-num">02</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="25" width="75" height="28" rx="4"/><path d="M14 39h66m-62-12 13 24m0-24 13 24m0-24 13 24m0-24 13 24m0-24 13 24M85 33h7v12h-7m-66-20v-7h11v7"/></svg><strong>가열 및 스크류</strong></button>
+<button class="station" type="button" aria-pressed="false" data-desc="녹은 PET가 넓고 얇은 틈으로 나오면서 판 모양으로 펼쳐집니다."><small class="station-num">03</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 28h40l28-11v36L57 42H17zM17 35h40l28-15m-28 15 28 15m0-15h12"/></svg><strong>T-DIE</strong></button>
+<button class="station" type="button" aria-pressed="false" data-desc="뜨거운 PET가 회전하는 롤을 지나며 식어 평평한 시트가 됩니다."><small class="station-num">04</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="41" cy="23" r="11"/><circle cx="41" cy="46" r="11"/><circle cx="65" cy="45" r="11"/><path d="M10 35h31q11 0 14 9t11 13h24"/></svg><strong>냉각롤</strong></button>
+<button class="station" type="button" aria-pressed="false" data-desc="포갠 컵이 잘 빠지도록 컵 바깥쪽이 될 면에 실리콘을 바릅니다."><small class="station-num">05</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 48h80M43 19h14l-5 11h-4zM48 41l2-5 2 5a2 2 0 0 1-4 0z"/><circle cx="25" cy="54" r="6"/><circle cx="70" cy="54" r="6"/></svg><strong>1차 코팅</strong></button>
+<button class="station" type="button" aria-pressed="false" data-desc="첫 코팅을 말린 뒤 컵 안쪽이 될 면에 김서림 방지 코팅을 합니다."><small class="station-num">06</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="19" width="68" height="36" rx="3"/><path d="M7 46h86m-61-6c-6-5 6-8 0-13m18 13c-6-5 6-8 0-13m18 13c-6-5 6-8 0-13"/></svg><strong>건조 · 2차 코팅</strong></button>
+<button class="station" type="button" aria-pressed="false" data-desc="완성된 시트를 커다란 롤에 감습니다."><small class="station-num">07</small><svg aria-hidden="true" viewBox="0 0 100 75" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="57" cy="38" r="20"/><circle cx="57" cy="38" r="14"/><circle cx="57" cy="38" r="6"/><path d="M11 57h47m-29 4h56m-52 0v6m46-6v6"/></svg><strong>롤 권취</strong></button>
+<a class="station-cup" href="#station-08"><small class="station-num">08</small><strong>시트에서 컵으로</strong></a></div>
   </div><div class="station-section"><section id="station-01" class="line-detail" aria-labelledby="stage-title-01"><div class="detail-top"><h3 id="stage-title-01" tabindex="-1"><span class="stage-number">1단계</span>호퍼</h3><a class="overview-return" href="#line-overview"><span class="overview-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="8" width="5" height="8" rx="1"/><rect x="9.5" y="5" width="5" height="14" rx="1"/><rect x="17" y="8" width="5" height="8" rx="1"/><path d="M7 12h2.5m5 0H17"/></svg></span>전체 공정 보기</a></div><nav class="detail-nav detail-nav-top" aria-label="01 공정 이동"><a class="stage-next" href="#station-02"><span><span class="nav-meta">다음 공정</span><span class="nav-label"><span class="nav-step">02</span> 가열 및 스크류</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></nav><div class="process-notes"><article class="process-note" data-note-stage="01"><span class="note-no" aria-hidden="true">01</span><div><h4>원료 투입</h4><p>호퍼는 원료를 담아 아래로 보내는 통입니다. 새 PET와 재생 PET를 <b class="key-amber">정해진 비율</b>로 공급하면 아래쪽 투입구에서 만나 압출기로 들어갑니다.</p><p class="feed-materials"><strong>재생 PET의 예:</strong> 사용한 페트병을 선별·세척해 잘게 만든 <b>병분쇄</b>, 시트 가장자리나 컵을 찍고 남은 자투리를 잘게 만든 <b>공정 분쇄</b>가 있습니다. 이런 조각을 녹여 다시 알갱이로 만든 것이 <b>재생 펠릿</b>입니다.</p></div></article></div><div class="detail-grid"><svg id="hopper-detail" viewBox="0 0 430 332" role="img" aria-labelledby="hd-title hd-desc">
 <title id="hd-title">호퍼 구조와 PET 원료 투입</title><desc id="hd-desc">왼쪽에서 신재, 오른쪽에서 재생 원료가 각각 밀폐된 투입관을 지나 하나의 메인 호퍼에 모인 뒤 압출기 투입구로 내려갑니다. 앞면 일부를 잘라 내부를 보여줍니다.</desc>
 <defs>
@@ -742,7 +911,8 @@ html{scroll-behavior:smooth}
   </div>
 </figure>
 </div></section>
-<section class="line-detail" id="station-02" aria-labelledby="stage-title-02"><div class="detail-top"><h3 id="stage-title-02" tabindex="-1"><span class="stage-number">2단계</span>가열 및 스크류</h3><a class="overview-return" href="#line-overview"><span class="overview-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="8" width="5" height="8" rx="1"/><rect x="9.5" y="5" width="5" height="14" rx="1"/><rect x="17" y="8" width="5" height="8" rx="1"/><path d="M7 12h2.5m5 0H17"/></svg></span>전체 공정 보기</a></div><nav class="detail-nav detail-nav-top" aria-label="02 공정 이동"><a class="stage-prev" href="#station-01"><span class="nav-arrow" aria-hidden="true">←</span><span><span class="nav-meta">이전 공정</span><span class="nav-label"><span class="nav-step">01</span> 호퍼</span></span></a><a class="stage-next" href="#station-03"><span><span class="nav-meta">다음 공정</span><span class="nav-label"><span class="nav-step">03</span> T-DIE · 냉각롤</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></nav><div class="process-notes"><article class="process-note" data-note-stage="02"><span class="note-no" aria-hidden="true">02</span><div><h4>가열 및 스크류</h4><p>히터가 PET를 데우고, 맞물려 도는 <b class="key-amber">두 스크류</b>가 원료를 섞고 밀어냅니다. PET는 점차 녹아 걸쭉한 상태로 T-DIE에 도착합니다.</p></div></article></div><div class="extrusion-demo">
+<section class="line-detail" id="station-02" aria-labelledby="stage-title-02"><div class="detail-top"><h3 id="stage-title-02" tabindex="-1"><span class="stage-number">2단계</span>가열 및 스크류</h3><a class="overview-return" href="#line-overview"><span class="overview-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="8" width="5" height="8" rx="1"/><rect x="9.5" y="5" width="5" height="14" rx="1"/><rect x="17" y="8" width="5" height="8" rx="1"/><path d="M7 12h2.5m5 0H17"/></svg></span>전체 공정 보기</a></div><nav class="detail-nav detail-nav-top" aria-label="02 공정 이동"><a class="stage-prev" href="#station-01"><span class="nav-arrow" aria-hidden="true">←</span><span><span class="nav-meta">이전 공정</span><span class="nav-label"><span class="nav-step">01</span> 호퍼</span></span></a><a class="stage-next" href="#station-03"><span><span class="nav-meta">다음 공정</span><span class="nav-label"><span class="nav-step">03~04</span> T-DIE · 냉각롤</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></nav><div class="process-notes"><article class="process-note" data-note-stage="02"><span class="note-no" aria-hidden="true">02</span><div><h4>가열 및 스크류</h4><p>히터가 PET를 데우고, 맞물려 도는 <b class="key-amber">두 스크류</b>가 원료를 섞고 밀어냅니다. PET는 점차 녹아 걸쭉한 상태로 T-DIE에 도착합니다.</p></div></article></div><div class="extrusion-demo">
+<p class="blend-link-badge" id="ex-blend-status">1단계 원료 배합 연동 · 신재 <strong>80%</strong> · 재생 <strong class="blend-recycled">20%</strong></p>
 
 <svg id="extrusion-cutaway" viewBox="0 0 960 306" role="img" aria-labelledby="ex-title ex-desc">
 <title id="ex-title">동방향 이중 스크류 압출기 절개도</title>
@@ -827,9 +997,25 @@ html{scroll-behavior:smooth}
  <text x="94" y="277" text-anchor="middle">구동부</text><text x="471" y="277" text-anchor="middle">같은 방향으로 회전하는 두 스크류</text><text x="849" y="277" text-anchor="middle" fill="#efc48f">용융 PET</text>
  <path d="M94 251v12m377-28v28m378-17v17" stroke="#738f87"/>
 </g>
-</svg><ol class="extrusion-zones"><li><b>투입</b>알갱이가 두 스크류 쪽으로 들어갑니다.</li><li><b>가열 · 용융</b>배럴에서 전달된 열로 말랑해진 알갱이가 스크류 사이에서 눌리고 섞이며 녹습니다.</li><li><b>앞으로 이송</b>점성이 있는 용융 PET가 출구 쪽으로 밀려납니다.</li></ol></div></section>
+</svg><div class="ex-controls" aria-label="압출 조건 조절">
+ <div class="ex-ctrl-item">
+  <label class="ex-ctrl-label" for="ex-temp">배럴 온도 <output id="ex-temp-val" for="ex-temp">270°C</output></label>
+  <input id="ex-temp" type="range" min="220" max="300" step="5" value="270">
+  <div class="ex-ctrl-ends" aria-hidden="true"><span>220°C · 저온</span><span>300°C · 고온</span></div>
+ </div>
+ <div class="ex-ctrl-item">
+  <label class="ex-ctrl-label" for="ex-rpm">스크류 속도 <output id="ex-rpm-val" for="ex-rpm">1.0×</output></label>
+  <input id="ex-rpm" type="range" min="0.5" max="2.0" step="0.1" value="1.0">
+  <div class="ex-ctrl-ends" aria-hidden="true"><span>느리게</span><span>빠르게</span></div>
+ </div>
+ <div class="ex-readout">
+  <div class="ex-readout-row"><span>용융 상태</span><strong id="ex-melt-state">적정 용융</strong></div>
+  <div class="ex-readout-row"><span>1단계 배합</span><strong id="ex-blend-inline">신재 80 · 재생 <span class="ex-recycled">20%</span></strong></div>
+  <p class="ex-status-line" id="ex-temp-note">PET가 고르게 녹아 T-DIE로 이송됩니다.</p>
+ </div>
+</div><ol class="extrusion-zones"><li><b>투입</b>알갱이가 두 스크류 쪽으로 들어갑니다.</li><li><b>가열 · 용융</b>배럴에서 전달된 열로 말랑해진 알갱이가 스크류 사이에서 눌리고 섞이며 녹습니다.</li><li><b>앞으로 이송</b>점성이 있는 용융 PET가 출구 쪽으로 밀려납니다.</li></ol></div></section>
 <section class="line-detail" id="station-03" aria-labelledby="stage-title-03">
-<div class="detail-top"><h3 id="stage-title-03" tabindex="-1"><span class="stage-number">3~4단계</span>T-DIE · 냉각롤</h3><a class="overview-return" href="#line-overview"><span class="overview-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="8" width="5" height="8" rx="1"/><rect x="9.5" y="5" width="5" height="14" rx="1"/><rect x="17" y="8" width="5" height="8" rx="1"/><path d="M7 12h2.5m5 0H17"/></svg></span>전체 공정 보기</a></div><nav class="detail-nav detail-nav-top" aria-label="03 공정 이동"><a class="stage-prev" href="#station-02"><span class="nav-arrow" aria-hidden="true">←</span><span><span class="nav-meta">이전 공정</span><span class="nav-label"><span class="nav-step">02</span> 가열 및 스크류</span></span></a><a class="stage-next" href="#station-05"><span><span class="nav-meta">다음 공정</span><span class="nav-label"><span class="nav-step">05</span> 양면 코팅과 건조</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></nav><div class="process-notes"><article class="process-note" data-note-stage="03"><span class="note-no" aria-hidden="true">03</span><div><h4>T-DIE</h4><p>녹은 PET를 장비 안에서 좌우로 고르게 펼칩니다. <b class="key-amber">넓고 얇은 틈</b>으로 나오면 한 줄기였던 PET가 평평한 시트가 됩니다.</p></div></article><article class="process-note" data-note-stage="04"><span class="note-no" aria-hidden="true">04</span><div><h4>냉각롤</h4><p>첫 롤 두 개의 간격으로 <b class="key-amber">두께를 조절</b>합니다. 이어지는 롤에 시트의 양면이 차례로 닿으면서 식고 굳습니다.</p></div></article></div>
+<div class="detail-top"><h3 id="stage-title-03" tabindex="-1"><span class="stage-number">3~4단계</span>T-DIE · 냉각롤</h3><a class="overview-return" href="#line-overview"><span class="overview-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="8" width="5" height="8" rx="1"/><rect x="9.5" y="5" width="5" height="14" rx="1"/><rect x="17" y="8" width="5" height="8" rx="1"/><path d="M7 12h2.5m5 0H17"/></svg></span>전체 공정 보기</a></div><nav class="detail-nav detail-nav-top" aria-label="03 공정 이동"><a class="stage-prev" href="#station-02"><span class="nav-arrow" aria-hidden="true">←</span><span><span class="nav-meta">이전 공정</span><span class="nav-label"><span class="nav-step">02</span> 가열 및 스크류</span></span></a><a class="stage-next" href="#station-05"><span><span class="nav-meta">다음 공정</span><span class="nav-label"><span class="nav-step">05~06</span> 양면 코팅과 건조</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></nav><div class="process-notes"><article class="process-note" data-note-stage="03"><span class="note-no" aria-hidden="true">03</span><div><h4>T-DIE</h4><p>녹은 PET를 장비 안에서 좌우로 고르게 펼칩니다. <b class="key-amber">넓고 얇은 틈</b>으로 나오면 한 줄기였던 PET가 평평한 시트가 됩니다.</p></div></article><article class="process-note" data-note-stage="04"><span class="note-no" aria-hidden="true">04</span><div><h4>냉각롤</h4><p>첫 롤 두 개의 간격으로 <b class="key-amber">두께를 조절</b>합니다. 이어지는 롤에 시트의 양면이 차례로 닿으면서 식고 굳습니다.</p></div></article></div>
 <div class="chill-demo">
 <svg id="chill-cutaway" viewBox="0 0 900 320" role="img" aria-labelledby="chill-title chill-desc">
 <title id="chill-title">T-DIE 토출구부터 두께 조절과 양면 냉각까지</title>
@@ -872,26 +1058,75 @@ html{scroll-behavior:smooth}
   <input id="nip-gap" type="range" min="0.35" max="1.10" step="0.01" value="0.70" aria-describedby="nip-help">
   <div class="cd-ends" aria-hidden="true"><span>좁게 · 얇게</span><span>넓게 · 두껍게</span></div>
  </div>
- <div class="cd-result">통과한 시트 두께<output id="cd-thickness-val" for="nip-gap">0.70 mm</output></div>
- <p class="cd-model-note" id="nip-help">토출 시트 1.10 mm를 가정한 모형입니다. 폭과 공급량을 일정하게 두고 롤 간격에 따른 두께 변화를 계산합니다. 두께는 눈에 잘 보이도록 확대했습니다.</p>
+ <div class="cd-results"><div class="cd-result">통과한 시트 두께<output id="cd-thickness-val" for="nip-gap">0.70 mm</output></div><div class="cd-result cd-speed">상대 이송 속도<output id="cd-speed-val" for="nip-gap">1.57×</output></div></div>
+ <p class="cd-model-note" id="nip-help">토출 시트 1.10 mm를 가정한 모형입니다. 공급량이 일정하므로 얇게 누를수록 시트 이송 속도가 빨라집니다. 두께는 눈에 잘 보이도록 확대했습니다.</p>
 </div>
-<p class="chill-caption">원료 배합과 냉각 조건에 따라 시트의 선명도가 달라질 수 있어요. 화면 속 변화는 이해를 돕기 위한 예시입니다.</p></div></section>
+<p class="chill-caption">위 도식의 체크무늬 변화는 냉각에 따른 선명도 차이를 보여 주는 예시이며, 실제 선명도는 원료 배합과 냉각 조건에 따라 달라질 수 있습니다.</p></div></section>
 <section class="line-detail" id="station-05" aria-labelledby="stage-title-05">
-<div class="detail-top"><h3 id="stage-title-05" tabindex="-1"><span class="stage-number">5~6단계</span>양면 코팅과 건조</h3><a class="overview-return" href="#line-overview"><span class="overview-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="8" width="5" height="8" rx="1"/><rect x="9.5" y="5" width="5" height="14" rx="1"/><rect x="17" y="8" width="5" height="8" rx="1"/><path d="M7 12h2.5m5 0H17"/></svg></span>전체 공정 보기</a></div><nav class="detail-nav detail-nav-top" aria-label="05 공정 이동"><a class="stage-prev" href="#station-03"><span class="nav-arrow" aria-hidden="true">←</span><span><span class="nav-meta">이전 공정</span><span class="nav-label"><span class="nav-step">03</span> T-DIE · 냉각롤</span></span></a><a class="stage-next" href="#station-07"><span><span class="nav-meta">다음 공정</span><span class="nav-label"><span class="nav-step">07</span> 롤 권취</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></nav><div class="process-notes"><article class="process-note" data-note-stage="05"><span class="note-no" aria-hidden="true">05</span><div><h4><b class="key-amber">포갠 컵이 잘 빠지게</b></h4><p>컵 바깥쪽이 될 면에 실리콘을 발라요.</p></div></article><article class="process-note" data-note-stage="06"><span class="note-no" aria-hidden="true">06</span><div><h4><b class="key-amber">컵 안쪽에 김이 덜 서리게</b></h4><p>컵 안쪽이 될 반대 면에 방담액을 발라요.</p></div></article></div>
+<div class="detail-top"><h3 id="stage-title-05" tabindex="-1"><span class="stage-number">5~6단계</span>양면 코팅과 건조</h3><a class="overview-return" href="#line-overview"><span class="overview-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="8" width="5" height="8" rx="1"/><rect x="9.5" y="5" width="5" height="14" rx="1"/><rect x="17" y="8" width="5" height="8" rx="1"/><path d="M7 12h2.5m5 0H17"/></svg></span>전체 공정 보기</a></div><nav class="detail-nav detail-nav-top" aria-label="05 공정 이동"><a class="stage-prev" href="#station-03"><span class="nav-arrow" aria-hidden="true">←</span><span><span class="nav-meta">이전 공정</span><span class="nav-label"><span class="nav-step">03~04</span> T-DIE · 냉각롤</span></span></a><a class="stage-next" href="#station-07"><span><span class="nav-meta">다음 공정</span><span class="nav-label"><span class="nav-step">07</span> 롤 권취</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></nav><div class="process-notes"><article class="process-note" data-note-stage="05"><span class="note-no" aria-hidden="true">05</span><div><h4><b class="key-amber">포갠 컵이 잘 빠지게</b></h4><p>컵 바깥쪽이 될 면에 실리콘을 바릅니다.</p></div></article><article class="process-note" data-note-stage="06"><span class="note-no" aria-hidden="true">06</span><div><h4><b class="key-amber">컵 안쪽에 김이 덜 서리게</b></h4><p>컵 안쪽이 될 반대 면에 방담액을 바릅니다.</p></div></article></div>
 <div class="coat-detail">
 <svg id="coat-cutaway" viewBox="530 8 681 179" role="img" aria-label="1차 실리콘 코팅과 2차 방담액 코팅, 2층 건조기와 가이드 롤을 지나는 시트의 측면도"></svg>
-<p class="chill-caption">1차 코팅을 건조기 아래층에서 말린 뒤, 가이드 롤을 돌아 반대 면을 2차 코팅합니다. 같은 건조기의 위층에서 두 번째 코팅을 말립니다.</p></div>
+<p class="chill-caption">1차 코팅을 건조기 아래층에서 말린 뒤, 가이드 롤을 돌아 반대 면을 2차 코팅합니다. 같은 건조기의 위층에서 두 번째 코팅을 말립니다.</p>
+<div class="coat-lab" aria-label="양면 코팅 효과 비교">
+ <div class="coat-lab-head"><h4>코팅 유무에 따른 컵 표면 차이</h4><span>아래 버튼을 눌러 위 도식과 컵 단면 변화를 비교해 보세요.</span></div>
+ <div class="coat-lab-grid">
+  <div class="coat-test">
+   <svg id="coat-sim-silicone" class="coat-test-svg" viewBox="0 0 112 96" role="img" aria-label="실리콘 코팅에 따른 포갠 컵 분리 비교">
+    <path d="M26 30l8 50h44l8-50" fill="#77b6a8" fill-opacity=".18" stroke="#9fd7c7" stroke-width="1.4" stroke-linejoin="round"/>
+    <ellipse cx="56" cy="30" rx="30" ry="6" fill="none" stroke="#b7e8d8" stroke-width="1.3"/>
+    <g id="cs-upper-cup" transform="translate(0 -10)">
+     <path d="M26 30l8 50h44l8-50" fill="#9de2ce" fill-opacity=".22" stroke="#d4f6ea" stroke-width="1.5" stroke-linejoin="round"/>
+     <ellipse cx="56" cy="30" rx="30" ry="6" fill="#213b38" fill-opacity=".35" stroke="#e4fbf2" stroke-width="1.4"/>
+    </g>
+    <path id="cs-sili-film" d="M27 28l7.5 46m50.5-46l-7.5 46" stroke="#ffbd69" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+    <path id="cs-sili-arrow" d="M56 17V6m-4 4 4-4 4 4" fill="none" stroke="#ffbd69" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="cs-sili-stick" opacity="0" stroke="#ff9b6a" stroke-width="1.4" stroke-linecap="round">
+     <path d="M28 42l5 3m-4 7 5 3M84 42l-5 3m4 7-5 3"/>
+    </g>
+   </svg>
+   <div class="coat-test-body">
+    <button type="button" class="coat-toggle" id="toggle-silicone" data-coat="silicone" aria-pressed="true"><i class="ct-dot" aria-hidden="true"></i><span>외면 · 실리콘 코팅</span><span class="ct-state">ON</span></button>
+    <p class="coat-test-desc" id="desc-silicone">미끄럼층이 형성되어 포갠 컵이 한 장씩 매끄럽게 분리됩니다.</p>
+   </div>
+  </div>
+  <div class="coat-test">
+   <svg id="coat-sim-antifog" class="coat-test-svg" viewBox="0 0 112 96" role="img" aria-label="방담 코팅에 따른 아이스 음료 김서림 비교">
+    <defs><filter id="af-blur"><feGaussianBlur stdDeviation="2.1"/></filter></defs>
+    <g id="af-ice-group">
+     <rect x="40" y="34" width="14" height="14" rx="2" transform="rotate(-12 47 41)" fill="#b9ece5" fill-opacity=".42" stroke="#e3fbf6" stroke-width="1"/>
+     <rect x="55" y="42" width="15" height="15" rx="2" transform="rotate(14 62 49)" fill="#b9ece5" fill-opacity=".38" stroke="#e3fbf6" stroke-width="1"/>
+     <rect x="44" y="54" width="13" height="13" rx="2" transform="rotate(6 50 60)" fill="#b9ece5" fill-opacity=".34" stroke="#e3fbf6" stroke-width="1"/>
+    </g>
+    <path d="M28 20l8 62h40l8-62" fill="#89d6da" fill-opacity=".14" stroke="#bfe8ec" stroke-width="1.5" stroke-linejoin="round"/>
+    <ellipse cx="56" cy="20" rx="28" ry="5.5" fill="none" stroke="#dcf6f8" stroke-width="1.3"/>
+    <path id="af-film" d="M33 27l6 49M79 27l-6 49" stroke="#77d9e1" stroke-width="2" stroke-linecap="round" opacity=".82"/>
+    <g id="af-fog-drops" opacity="0">
+     <path d="M30 24l7 54h38l7-54Z" fill="#dceee9" fill-opacity=".38"/>
+     <g fill="#f0fffb" fill-opacity=".78">
+      <circle cx="42" cy="36" r="2.1"/><circle cx="52" cy="32" r="1.6"/><circle cx="66" cy="38" r="2.3"/><circle cx="72" cy="48" r="1.8"/>
+      <circle cx="46" cy="52" r="2.4"/><circle cx="58" cy="48" r="1.9"/><circle cx="64" cy="60" r="2.2"/><circle cx="48" cy="66" r="1.7"/>
+      <circle cx="57" cy="68" r="2.0"/><circle cx="40" cy="45" r="1.4"/><circle cx="69" cy="30" r="1.4"/><circle cx="54" cy="58" r="1.5"/>
+     </g>
+    </g>
+   </svg>
+   <div class="coat-test-body">
+    <button type="button" class="coat-toggle" id="toggle-antifog" data-coat="antifog" aria-pressed="true"><i class="ct-dot" aria-hidden="true"></i><span>내면 · 방담 코팅</span><span class="ct-state">ON</span></button>
+    <p class="coat-test-desc" id="desc-antifog">물방울이 얇은 수막으로 퍼져 아이스 음료가 선명하게 보입니다.</p>
+   </div>
+  </div>
+ </div>
+</div></div>
 
 </section>
 
-<section class="line-detail" id="station-07" aria-labelledby="stage-title-07"><div class="detail-top"><h3 id="stage-title-07" tabindex="-1"><span class="stage-number">7단계</span>롤 권취</h3><a class="overview-return" href="#line-overview"><span class="overview-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="8" width="5" height="8" rx="1"/><rect x="9.5" y="5" width="5" height="14" rx="1"/><rect x="17" y="8" width="5" height="8" rx="1"/><path d="M7 12h2.5m5 0H17"/></svg></span>전체 공정 보기</a></div><nav class="detail-nav detail-nav-top" aria-label="07 공정 이동"><a class="stage-prev" href="#station-05"><span class="nav-arrow" aria-hidden="true">←</span><span><span class="nav-meta">이전 공정</span><span class="nav-label"><span class="nav-step">05</span> 양면 코팅과 건조</span></span></a></nav><div class="process-notes"><article class="process-note" data-note-stage="07"><span class="note-no" aria-hidden="true">07</span><div><h4>롤 권취</h4><p>권취는 긴 시트를 롤에 감는 공정입니다. 시트를 일정한 힘으로 당겨 <b class="key-amber">롤의 심에 고르게 감아</b> 두면, 다음 설비에서 다시 풀어 쓸 수 있습니다.</p></div></article></div>
+<section class="line-detail" id="station-07" aria-labelledby="stage-title-07"><div class="detail-top"><h3 id="stage-title-07" tabindex="-1"><span class="stage-number">7단계</span>롤 권취</h3><a class="overview-return" href="#line-overview"><span class="overview-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="8" width="5" height="8" rx="1"/><rect x="9.5" y="5" width="5" height="14" rx="1"/><rect x="17" y="8" width="5" height="8" rx="1"/><path d="M7 12h2.5m5 0H17"/></svg></span>전체 공정 보기</a></div><nav class="detail-nav detail-nav-top" aria-label="07 공정 이동"><a class="stage-prev" href="#station-05"><span class="nav-arrow" aria-hidden="true">←</span><span><span class="nav-meta">이전 공정</span><span class="nav-label"><span class="nav-step">05~06</span> 양면 코팅과 건조</span></span></a><a class="stage-next" href="#station-08"><span><span class="nav-meta">다음 공정</span><span class="nav-label"><span class="nav-step">08</span> 시트에서 컵으로</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></nav><div class="process-notes"><article class="process-note" data-note-stage="07"><span class="note-no" aria-hidden="true">07</span><div><h4>롤 권취</h4><p>권취는 긴 시트를 롤에 감는 공정입니다. 시트를 일정한 힘으로 당겨 <b class="key-amber">롤의 심에 고르게 감아</b> 두면, 다음 설비에서 다시 풀어 쓸 수 있습니다.</p></div></article></div>
 <div class="wind-showcase">
  <svg class="station-view" role="img" aria-label="가이드롤을 지나 한 롤로 감기는 PET 시트 입체도" viewBox="1016 45 259 228"><g><g id="wind-training-floor"></g><g id="wind-training-art"></g></g></svg>
  <div class="wind-lab wind-inline">
   <div class="wind-actions"><span>권취 진행</span><output id="wind-amount-value" aria-hidden="true">0%</output></div>
   <progress id="wind-progress" max="100" value="0" aria-label="권취 진행"></progress>
-  <div class="wind-lab-cta"><button id="wind-start" type="button">시트 감기</button></div>
-  <p id="wind-status" class="wind-live" role="status"></p><div class="wind-experiment-cue"><a class="wind-experiment-link" href="#tension-lab" aria-describedby="wind-why">권취 장력 조절해 보기 <span aria-hidden="true">↓</span></a><p id="wind-why">너무 느슨하면 시트가 바닥에 닿고, 너무 팽팽하면 시트가 찢어지거나 롤의 종이 심이 눌릴 수 있어요.</p></div>
+  <div class="wind-lab-cta"><button id="wind-start" type="button">시트 감기</button><a class="wind-handoff-btn" id="wind-handoff-btn" href="#station-08" hidden>이 롤로 컵 만들기 →</a></div>
+  <p id="wind-status" class="wind-live" role="status"></p><div class="wind-experiment-cue"><a class="wind-experiment-link" href="#tension-lab" aria-describedby="wind-why">권취 장력 조절해 보기 <span aria-hidden="true">↓</span></a><p id="wind-why">너무 느슨하면 시트가 바닥에 닿고, 너무 팽팽하면 시트가 찢어지거나 롤의 종이 심이 눌릴 수 있습니다.</p></div>
  </div>
 </div>
 <section id="tension-lab" aria-labelledby="tens-heading">
@@ -915,6 +1150,7 @@ html{scroll-behavior:smooth}
    <path id="tens-sheet" d="M26 45H348"/>
    <path id="tens-contact-top" fill="#ffbd69" fill-opacity=".44" stroke="#ffbd69" stroke-width="2.3" stroke-linecap="round"/>
    <path id="tens-clear" stroke="#d5f4e4" stroke-opacity=".65" stroke-dasharray="2 3"/>
+   <g id="tens-rig-front"></g>
    <text x="104" y="2" text-anchor="middle">가이드롤</text>
    <text x="383" y="2" text-anchor="middle">권취롤</text>
    <text x="414" y="146" text-anchor="end">바닥</text>
@@ -931,7 +1167,7 @@ html{scroll-behavior:smooth}
    <p class="tens-model" id="tens-model">두께 0.70 mm로 고정한 교육용 모형입니다. 테이퍼 장력은 이 예시에서 롤이 가장 커질 때 시작값보다 25% 낮아집니다. 실제 설비의 설정값은 아니며, 시트 파단과 지관 변형은 계산하지 않습니다.</p>
   </div>
  </div>
-</section><dialog id="wind-complete" aria-labelledby="wind-complete-title" aria-describedby="wind-complete-copy"><h3 id="wind-complete-title">이제, 컵으로</h3><p id="wind-complete-copy">방금 감은 시트를 풀어 컵으로 만들어 볼까요?</p><a class="stage-next" href="#station-08" autofocus>이 롤로 컵 만들기 →</a><button id="wind-complete-close" type="button">권취 화면 보기</button></dialog></section>
+</section><dialog id="wind-complete" aria-labelledby="wind-complete-title" aria-describedby="wind-complete-copy"><h3 id="wind-complete-title">이제, 컵으로</h3><p id="wind-complete-copy">방금 감은 시트를 풀어 투명 컵으로 성형합니다.</p><a class="stage-next" href="#station-08" autofocus>이 롤로 컵 만들기 →</a><button id="wind-complete-close" type="button">권취 화면 보기</button></dialog></section>
   </div>
 </section>
 <section class="form-chapter" id="station-08" aria-labelledby="stage-title-08">
@@ -956,68 +1192,12 @@ html{scroll-behavior:smooth}
     </symbol>
    </defs>
    <ellipse cx="441" cy="217" rx="333" ry="188" fill="url(#fm-halo)"/>
-   <g id="fm-floor-machine">
-    <path d="M55 304 763 304 853 357 149 357Z" fill="url(#fm-floor)" stroke="#315048"/><path d="M55 304 763 304 853 357 149 357Z" fill="url(#fm-grid)"/>
-    <g id="fm-unwind-bed">
-     <path d="M78 324H255l25 13H103Z" fill="#395951"/><path d="M103 337h177v8H103Z" fill="#243f38"/>
-     <path d="M99 323l9-130 14 2-6 129zm75 10l16-98 14 2-12 96z" fill="#547379" stroke="#96aeb1"/>
-     <path d="M115 194l82 43" fill="none" stroke="#cee1d9" stroke-width="12"/>
-    </g>
-    <g id="fm-line-bed">
-     <path d="M252 274 750 274 815 309 315 309Z" fill="#516e70" stroke="#71928e"/>
-     <path d="M315 309H815v16H315Z" fill="#314e51" stroke="#5a7a76"/>
-     <path d="M323 324v20h15v-20m103 0v22h15v-22m158 0v23h15v-23m166 0v23h15v-23" fill="#557775" stroke="#83a39b"/>
-     <path d="M295 281H743l40 22H335Z" fill="#203a37"/>
-     <path d="M263 191H755M314 251H804" stroke="#85a89e" stroke-width="5"/>
-     <path d="M263 189H755M314 248H804" stroke="#c4d8d0" stroke-width="1"/>
-     <path d="M279 162h147l32 17H310Z" fill="#5a7374" stroke="#879e9b"/>
-     <path d="M279 162v25l31 17v-25zm31 17h148v25H310Z" fill="url(#fm-steel)" stroke="#7b9697"/>
-     <path id="fm-heat" d="M314 203h135m-121 7h110" fill="none" stroke="#ffbf79" stroke-linecap="round" stroke-width="4"/>
-     <path d="M472 262h133l44 24H515Z" fill="#596875" stroke="#98a9b1"/>
-     <path d="M515 286h134v11H515Z" fill="#3c535a"/>
-     <path d="M465 269l-12-151 9-8 17 152zm132 0V110l11 6v152zm43 24V137l10 7v151z" fill="#647f86" stroke="#9badb0"/>
-     <path d="M457 110H608l42 26H497Z" fill="#9cadae" stroke="#c6d7d5"/><path d="M497 136h153v12H497Z" fill="#45616a"/>
-     <path d="M701 266h76l41 22h-77Z" fill="#63817b" stroke="#a5bdb2"/>
-    </g>
-   </g>
-       <g id="fm-legacy"><svg x="0" y="0" width="880" height="400" viewBox="1090 52 217 200" preserveAspectRatio="xMidYMid meet"><use href="#factory-art"/></svg></g>
+   <g id="fm-floor-machine"><g id="fm-line-bed"></g><g id="fm-mold"></g></g>
 <g id="fm-film-group" clip-path="url(#fm-feed-clip)">
      <path id="fm-film-full" d="M168 147L253 190Q259 192 265 192H754l45 55H310Q304 247 298 245L213 202Z" fill="url(#fm-film)" stroke="#ccf9e8" stroke-width="1.7" fill-rule="evenodd"/>
      <path id="fm-travel" d="M187 164L270 204H767M210 192L293 229H786" stroke="#f0fff6" stroke-width="1.7" stroke-dasharray="4 18" fill="none"/>
    </g>
-   <g id="fm-roll-shift"><use href="#fm-roll-template" transform="scale(1.275 1.12) translate(-1182.36 -138.52)"/><g transform="translate(45 55)"><path id="fm-hub" d="M7 0h2" stroke="#bdccc9" stroke-width="2"/></g></g><g id="fm-unwind-front" style="opacity:0">
- <path d="M84 315h140l36 21H120Z" fill="#68838a" stroke="#a4b9b8"/><path d="M120 336h140v11H120l-36-21v-11Z" fill="#2d4f57" stroke="#698b93"/>
- <path d="M119 345h34v9h-34zm99 0h24v9h-24z" fill="#4d6c70" stroke="#a1b9b1"/>
- <path d="M127 169l10 9-13 135-12-8Z" fill="#3b5d66" stroke="#89abb0"/>
- <path d="M204 238h14l-14 93h-21z" fill="#5a7880" stroke="#aac2c0"/><path d="M218 238l10 6-14 92-10-5Z" fill="#304f5b" stroke="#71919f"/>
- <path d="M191 324h26l12 8h-27z" fill="#9aafb0" stroke="#a8c1c0"/><path d="M202 332h27v6h-27z" fill="#577980"/>
- <path d="M193 233l12 12" stroke="#9bb4b8" stroke-width="11"/><path d="M185 236l18 15 17-9-17-15Z" fill="url(#fm-steel)" stroke="#b3c7c7"/>
- <circle cx="204" cy="244" r="10" fill="#375461" stroke="#a8c5c9" stroke-width="1.7"/><circle cx="204" cy="244" r="6" fill="#243b42" stroke="#8aabad"/>
- <circle cx="205" cy="242" r="2" fill="#c5d4cb"/>
- <path d="M196 252h15v15h-15z" fill="#3b5b66"/><path d="M227 310h16l11 6h-16zm11 6h16v13h-16z" fill="#345c65" stroke="#8daab0"/>
- <path d="M220 258q18 7 18 22v31" stroke="#314950" stroke-width="3" fill="none"/>
- <path d="M281 246h12l-14 77h-13z" fill="#4b6e77" stroke="#8eacac"/>
- <path d="M296 244h12l-13 82h-12z" fill="#5f8388" stroke="#a2b7b8"/>
- <path d="M281 326h17l11 7h-17z" fill="#8ea6a9" stroke="#a7c1c4"/>
- <path d="M258 185l48 55" stroke="#a8c6c7" stroke-width="11"/><path d="M258 184l48 55" stroke="#e1f0ea" stroke-opacity=".83" stroke-width="3"/>
- <circle cx="305" cy="241" r="6.5" fill="#567782" stroke="#bbcecc"/><circle cx="305" cy="241" r="2.4" fill="#243f48"/>
-</g><g id="fm-drawn-cups">
-    <use href="#fm-clear-cup" transform="translate(521 211) scale(.145 .19)"/>
-    <use href="#fm-clear-cup" transform="translate(555 219) scale(.145 .19)"/>
-    <use href="#fm-clear-cup" transform="translate(589 227) scale(.145 .19)"/>
-   </g>
-   <g id="fm-mold">
-    <path d="M477 153h120l43 23H520Z" fill="#a8b9b9" stroke="#d0dfdc"/>
-    <path d="M520 176h120v19H520Z" fill="url(#fm-steel)" stroke="#9cb3b2"/>
-    <path d="M477 153l43 23v19l-43-23Z" fill="#456068" stroke="#849a9d"/>
-    <path d="M525 196h21m13 0h21m13 0h21" stroke="#b5c9c5" stroke-width="5"/>
-    <path d="M540 171v-28m55 28v-28" stroke="#d8e5e4" stroke-width="5"/>
-   </g>
-   <g id="fm-stack">
-    <use href="#fm-clear-cup" transform="translate(768 240) scale(.174 .17)"/>
-    <use href="#fm-clear-cup" transform="translate(768 233) scale(.174 .17)"/>
-    <use href="#fm-clear-cup" transform="translate(768 226) scale(.174 .17)"/>
-   </g>
+   <g id="fm-roll-shift"><use href="#fm-roll-template" transform="scale(1.275 1.12) translate(-1182.36 -138.52)"/><g transform="translate(45 55)"><path id="fm-hub" d="M7 0h2" stroke="#bdccc9" stroke-width="2"/></g></g><g id="fm-unwind-front" style="opacity:0"><g id="fm-heat"></g></g>
    <g id="fm-closeup" style="opacity:0">
  <ellipse cx="446" cy="287" rx="254" ry="49" fill="#0b1817"/>
  <path d="M193 274h412l69 43H258Z" fill="#41635e" stroke="#668982"/>
@@ -1058,9 +1238,9 @@ html{scroll-behavior:smooth}
   <use id="fm-top-stack-cup" href="#fm-clear-cup" transform="translate(711 230) scale(.29 .26)"/>
  </g>
  <ellipse id="fm-mold-glint" cx="447" cy="222" rx="219" ry="30" fill="url(#fm-halo)" style="opacity:0"/>
-</g><g id="fm-hero-cup"><ellipse cy="148" rx="99" ry="13" fill="#090f11" opacity=".36"/><use href="#fm-clear-cup" transform="rotate(-4) translate(0 -112)"/></g>
-  </svg><div id="form-studio" aria-hidden="true"></div><div id="form-final-copy" aria-hidden="true"><strong class="final-line"><span class="end-row">알갱이에서 한 장으로.</span><span class="end-row">한 장에서 <b class="key-amber">컵으로.</b></span></strong></div><canvas id="form-product" aria-label="성형을 마친 투명 PET 컵"></canvas><div id="form-wipe" aria-hidden="true"></div></div>
-  <div class="form-progress" aria-hidden="true"><span id="form-meter"></span></div><div class="form-under"><div><p id="form-phase">성형할 롤</p><p id="form-copy">07에서 감은 롤을 컵 성형기로 옮깁니다.</p></div>
+</g>
+  </svg><div id="form-studio" aria-hidden="true"></div><div id="form-final-copy" aria-hidden="true"><strong class="final-line"><span class="end-row">알갱이에서 한 장으로.</span><span class="end-row">한 장에서 <b class="key-amber">컵으로.</b></span></strong><dl class="cup-spec-list" id="cup-spec-desktop"></dl></div><canvas id="form-product" aria-label="성형을 마친 투명 PET 컵"></canvas><span id="form-drag-hint" aria-hidden="true">드래그하여 회전</span><div id="form-wipe" aria-hidden="true"></div></div>
+  <div class="form-progress" aria-hidden="true"><span id="form-meter"></span></div><div class="form-under"><div><p id="form-phase">성형할 롤</p><p id="form-copy">07에서 감은 롤을 컵 성형기로 옮깁니다.</p><dl class="cup-spec-list cup-spec-mobile" id="cup-spec-mobile"></dl></div>
    <div class="form-actions"><button type="button" class="form-primary" id="form-play">영상 재생</button><div class="form-steps" aria-label="컵 성형 장면 선택"><button type="button" data-form-beat="0" aria-pressed="true">롤 이동</button><button type="button" data-form-beat="1" aria-pressed="false">풀림·성형</button><button type="button" data-form-beat="2" aria-pressed="false">완성 컵</button></div></div>
   </div>
  </div>
@@ -1076,7 +1256,8 @@ html{scroll-behavior:smooth}
 <li><strong>코팅과 건조:</strong> 시트 용도에 따라 실리콘, 방담, 정전기 방지 등 표면 처리를 선택할 수 있습니다. 한 면만 코팅하거나 양면을 코팅하기도 합니다. 화면의 트레이 두 개와 건조기 한 대는 이 페이지에서 보여주는 특정 배치입니다. <a href="https://www.kptech.kr/en/apet" target="_blank" rel="noopener noreferrer">KPTECH APET 표면 처리</a> · <a href="https://www.fenc.com/en-US/product/polyester/ssp/noserial/petsheet" target="_blank" rel="noopener noreferrer">FENC 용도별 APET</a></li>
 <li><strong>권취:</strong> 일정한 장력으로 시트를 감으면 롤 가장자리를 고르게 맞추고 다음 설비에 공급하기가 쉽습니다. 가장자리를 잘라 폭을 맞추거나 자동으로 롤을 바꾸는 장비도 있습니다. <a href="https://www.useon.com/pet-recycling/pet-sheet-extrusion-line/" target="_blank" rel="noopener noreferrer">USEON 권취·가장자리 절단</a></li>
 <li><strong>성형:</strong> 롤에 감아 둔 시트를 별도 설비에서 풀어 성형할 수도 있고, 라인 구성에 따라 압출기와 성형기를 연결할 수도 있습니다. 컵 성형, 절단, 적층을 연속으로 하는 장비가 있습니다. <a href="https://www.illig.de/en-de/solutions/RDM-54K" target="_blank" rel="noopener noreferrer">ILLIG 컵 성형·절단·적층</a></li>
-</ol></div></details>
+</ol><p class="ref-license"><strong>제작 및 출처:</strong> 외부 3D·물리 라이브러리 없이 단일 HTML(SVG·Canvas)로 구현했습니다. 글꼴은 <a href="https://github.com/orioncactus/pretendard" target="_blank" rel="noopener noreferrer">Pretendard Variable</a> (SIL Open Font License 1.1)을 사용했습니다.</p></div></details>
+<footer class="page-end"><p><strong>PET 알갱이에서 투명 컵까지</strong> · PET 시트 압출·성형 공정 안내 <span class="foot-sub">· 글꼴: Pretendard (SIL OFL 1.1)</span></p><nav aria-label="페이지 하단 이동"><a href="#line-overview">전체 공정 보기</a><a href="#top">↑ 오프닝으로</a></nav></footer>
 <script>
 'use strict';
 const canvas=document.getElementById('cup'),c=canvas.getContext('2d'),motion=document.getElementById('motion'),reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -1093,7 +1274,7 @@ function poly(pts){c.beginPath();for(let i=0;i<pts.length;i++){const [x,y]=pts[i
 function gradient(x0,y0,x1,y1,stops){const o=c.createLinearGradient(x0,y0,x1,y1);for(const [a,b] of stops)o.addColorStop(a,b);return o;}
 
 if(finished){
- const light=pose?.light??1, sweep=light>.98?0:Math.sin(Math.PI*light), white='#e7fff6';
+ const light=pose?.light??1, sweep=light>.98?0:Math.sin(Math.PI*light), white='#e7fff6', haze=pose?.haze??0;
  // Render the rear rim first, then the sidewall, then the foreground lip.
  const mouth=c.createLinearGradient(0,t-22,0,t+23);
  mouth.addColorStop(0,'#a7e2d44c');mouth.addColorStop(.5,'#192e365a');mouth.addColorStop(1,'#e5fff72f');
@@ -1102,13 +1283,15 @@ if(finished){
  ring(t+2,r-4,'#f8fff699',1.0,Math.PI,2*Math.PI);
  c.save();shell();c.clip();
  c.fillStyle=gradient(-r,0,r,0,[[0,'#f5fff8ae'],[.026,'#bdfff294'],[.085,'#6cb3ba28'],[.18,'#17363b18'],[.30,'#e3fff328'],[.48,'#ddfaef0c'],[.60,'#b6e3d211'],[.75,'#2b565b21'],[.87,'#9addc456'],[.967,'#f0f9db88'],[1,'#faffedb5']]);c.fillRect(-111,-123,222,286);
+ if(haze>.005){c.fillStyle='rgba(218,229,204,'+(haze*.22).toFixed(3)+')';c.fillRect(-111,-123,222,286);}
  c.fillStyle=gradient(0,t,0,b+14,[[0,'#16232f0a'],[.12,'#d5fff129'],[.45,'#ffffff00'],[.78,'#d7f8e600'],[.92,'#dff8ef34'],[1,'#b9f1dd82']]);c.fillRect(-110,t,220,270);
  function reflection(start,end,half,stops){
   c.save();c.transform(1,0,(end-start)/241,1,start,0);
   c.fillStyle=gradient(-half,0,half,0,stops);c.fillRect(-half,t,2*half,259);c.restore();
  }
- reflection(-66,-47,21,[[0,'#fff0'],[.32,'#dcfff330'],[.46,'#e8fff6a0'],[.54,'#e4fff575'],[.68,'#b2f2df19'],[1,'#fff0']]);
- reflection(66,48,26,[[0,'#fff0'],[.26,'#fff3b01b'],[.55,'#f9f5d247'],[.76,'#edfff531'],[1,'#fff0']]);
+ const rShift=Math.sin(angle)*18;
+ reflection(-66+rShift,-47+rShift*.7,21,[[0,'#fff0'],[.32,'#dcfff330'],[.46,'#e8fff6a0'],[.54,'#e4fff575'],[.68,'#b2f2df19'],[1,'#fff0']]);
+ reflection(66-rShift*.8,48-rShift*.6,26,[[0,'#fff0'],[.26,'#fff3b01b'],[.55,'#f9f5d247'],[.76,'#edfff531'],[1,'#fff0']]);
  if(sweep>.01)reflection(-140+275*light,-125+244*light,24,[[0,'#fff0'],[.36,'rgba(189,250,221,'+(.10*sweep)+')'],[.50,'rgba(247,255,226,'+(.56*sweep)+')'],[.65,'rgba(238,255,222,'+(.15*sweep)+')'],[1,'#fff0']]);
  c.restore();
  // Crisp rim and thin highlights show the wall thickness without a wireframe.
@@ -1162,7 +1345,7 @@ new ResizeObserver(resize).observe(canvas);resize();updateButton();if("Intersect
   const interrupt=()=>{handsOn=true;};
   for(const name of ['wheel','touchstart','keydown','pointerdown'])window.addEventListener(name,interrupt,{passive:true,once:true});
   function moveOn(){if(handsOn||document.hidden||window.scrollY>16||location.hash)return;document.getElementById('line-overview').scrollIntoView({behavior:'smooth',block:'start'});}
-  function draw(t){start??=t;const u=Math.min(1,(t-start)/2400);show(1-Math.pow(1-u,2));if(u<1) requestAnimationFrame(draw);else setTimeout(moveOn,650);}
+  function draw(t){start??=t;const u=Math.min(1,(t-start)/3400);show(1-Math.pow(1-u,2));if(u<1) requestAnimationFrame(draw);else setTimeout(moveOn,650);}
   requestAnimationFrame(draw);
 })();
 </script><script>
@@ -1235,8 +1418,8 @@ new ResizeObserver(resize).observe(canvas);resize();updateButton();if("Intersect
    }
  }
  function moveTo(target,focus){
-   focus.focus({preventScroll:true});
-   target.scrollIntoView({behavior:reduceScrew.matches?'instant':'smooth',block:'start'});
+   if(focus&&focus.focus)focus.focus({preventScroll:true});
+   if(target)target.scrollIntoView({behavior:reduceScrew.matches?'instant':'smooth',block:'start'});
  }
 
  const metal=['#becbc8','#879c9b','#51696c'], frame=['#758d84','#506960','#2a423f'], green=['#abc8ad','#678972','#48675e'], amber=['#cbb790','#937958','#5b4b38'];
@@ -1571,10 +1754,11 @@ new ResizeObserver(resize).observe(canvas);resize();updateButton();if("Intersect
   lightFactory=paused;
   factoryMotion.setAttribute('aria-pressed',String(!paused));
   factoryMotion.textContent=paused?'▶ 생산라인 가동하기':'Ⅱ 생산라인 멈추기';
-  factoryMotion.title=automatic?'화면이 느려져 전체 라인의 움직임만 자동으로 멈췄어요.':'전체 라인의 움직임을 켜거나 끕니다.';
+  factoryMotion.title=automatic?'화면이 느려져 전체 라인의 움직임만 자동으로 멈췄습니다.':'전체 라인의 움직임을 켜거나 끕니다.';
   updateRollPlayback();
  }
  factoryMotion.addEventListener('click',()=>{userChoseMotion=true;setFactoryMotion(!lightFactory);});
+ setFactoryMotion(rollPref.matches);
 
 
  // A roller and both bearings share one x/height axis. Stands reach the deck.
@@ -1743,9 +1927,11 @@ const dryerGuideR=15.91;
  function drawWindDetail(){
   const output=document.getElementById('wind-amount-value'),progress=document.getElementById('wind-progress');
   const art=document.getElementById('wind-training-art'),floor=document.getElementById('wind-training-floor'),main=art.closest('svg');
-  const btn=document.getElementById('wind-start'),from=document.getElementById('station-07'),to=document.getElementById('station-08'),modal=document.getElementById('wind-complete'),link=from.querySelector('a[href="#station-08"]');
+  const btn=document.getElementById('wind-start'),from=document.getElementById('station-07'),to=document.getElementById('station-08'),modal=document.getElementById('wind-complete');
+  const modalLink=modal.querySelector('a[href="#station-08"]'),inlineLink=document.getElementById('wind-handoff-btn');
+  const handoffLinks=[modalLink,inlineLink].filter(Boolean);
   const reduced=matchMedia('(prefers-reduced-motion:reduce)');document.getElementById('wind-complete-close').addEventListener('click',()=>modal.close());
-  let value=0, busy=false, leaving=false, currentRadius=12,cameraBlend=1;const travel=()=>286*value/100,takeupTurn=()=>572*(currentRadius-12)/(32*32-12*12);
+  let value=0, busy=false, leaving=false, currentRadius=12,cameraBlend=1,zoomProgress=0;const travel=()=>286*value/100,takeupTurn=()=>572*(currentRadius-12)/(32*32-12*12);
   function mainArt(){
    const original=top;top=false;windingCamera=cameraBlend;
    const clip=webSilhouette.length;
@@ -1774,30 +1960,35 @@ const dryerGuideR=15.91;
    for(const [i,line] of [...art.querySelectorAll('.wind-feed-mark')].entries())line.style.strokeDashoffset=String(-meters+i*6);
 
    webSilhouette.length=clip;top=original;windingCamera=0;
-   let frame=cameraBlend===1?[1016,45,260,228]:[1016-7*cameraBlend,45+9*cameraBlend,259-20*cameraBlend,228-17*cameraBlend];
-   if(window.innerWidth<=740 && cameraBlend===1){
+   const rollCx=1200+12*(.49-.68*cameraBlend),rollCy=163+12*(.68-.13*cameraBlend);
+   const baseFrame=[1016,45,260,228];
+   const targetFrame=[rollCx-102,rollCy-89,204,179];
+   let frame=baseFrame.map((v,idx)=>v+(targetFrame[idx]-v)*zoomProgress);
+   if(window.innerWidth<=740 && zoomProgress===0){
      const f=floor.getBBox(),a=art.getBBox(),l=Math.min(f.x,a.x)-5,r=Math.max(f.x+f.width,a.x+a.width)+5;
      frame=[l,frame[1],r-l,frame[3]];
    }
-   main.setAttribute('viewBox',frame.join(' '));
+   main.setAttribute('viewBox',frame.map(n=>n.toFixed(2)).join(' '));
   }
   function change(n){
    value=n;currentRadius=Math.sqrt(12*12+(32*32-12*12)*n/100);
-   progress.value=n; output.value=Math.round(n)+'%';link.classList.toggle('wind-ready',n===100);
+   progress.value=n; output.value=Math.round(n)+'%';
+   for(const el of handoffLinks)el.classList.toggle('wind-ready',n===100);
+   if(inlineLink)inlineLink.hidden=n!==100;
    mainArt();
   }
   function go(){
    leaving=false;from.classList.remove('wind-out');
    if(location.hash!=='#station-08')history.pushState(null,'','#station-08');
-   to.scrollIntoView({behavior:'instant',block:'start'});cameraBlend=1;mainArt();
+   to.scrollIntoView({behavior:'instant',block:'start'});cameraBlend=1;zoomProgress=0;mainArt();
    const heading=document.getElementById('stage-title-08');heading.setAttribute('tabindex','-1');heading.focus({preventScroll:true});
    to.dispatchEvent(new Event('roll-handoff'));
   }
   function cut(){
    if(reduced.matches){go();return;}
    from.classList.add('wind-out');let start, last=0;
-   function towardRoll(t){start??=t;const q=Math.min(1,(t-start)/620);if(q>=1){go();return;}
-    if(t-last>=52){last=t;cameraBlend=1-q*q*(3-2*q);mainArt();}
+   function towardRoll(t){start??=t;const q=Math.min(1,(t-start)/580);if(q>=1){go();return;}
+    if(t-last>=42){last=t;const eased=q*q*(3-2*q);cameraBlend=1-eased;zoomProgress=eased;mainArt();}
     requestAnimationFrame(towardRoll);
    }
    requestAnimationFrame(towardRoll);
@@ -1806,7 +1997,7 @@ const dryerGuideR=15.91;
    busy=true;btn.disabled=true;btn.textContent='시트 감는 중';from.classList.add('wind-running');
    let start,last=0;function stop(){
     change(100);busy=false;btn.disabled=false;btn.textContent='다시 감기';from.classList.remove('wind-running');
-    document.getElementById('wind-status').textContent='권취 완료. 이 롤로 컵을 만들 수 있어요.';
+    document.getElementById('wind-status').textContent='권취 완료. 이 롤로 컵을 만들 수 있습니다.';
     if(then)then();else {const show=()=>{if(value===100&&!busy&&!modal.open)modal.showModal();};if(reduced.matches)show();else setTimeout(show,260);}
    }
    if(reduced.matches){stop();return;}
@@ -1816,11 +2007,13 @@ const dryerGuideR=15.91;
    }requestAnimationFrame(tick);
   }
   btn.addEventListener('click',()=>{if(busy||leaving)return;change(0);document.getElementById('wind-status').textContent='권취를 시작합니다.';run(0,2500);});
-  link.addEventListener('click',ev=>{
-   if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
-   ev.preventDefault();if(leaving||busy)return;leaving=true;if(modal.open)modal.close();
-   if(value===100)cut();else run(value,650,cut);
-  });
+  for(const el of handoffLinks){
+   el.addEventListener('click',ev=>{
+    if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
+    ev.preventDefault();if(leaving||busy)return;leaving=true;if(modal.open)modal.close();
+    if(value===100)cut();else run(value,650,cut);
+   });
+  }
   change(0);
  }
  function drawDoubleCoatDetail(){
@@ -1832,9 +2025,9 @@ const dryerGuideR=15.91;
   const tank=(x,l,r,bottom,lip,level,color)=>'<g><rect x="'+x+'" y="'+Y(lip)+'" width="'+(r-x)+'" height="'+(lip-bottom)+'" rx="2" fill="#193834" stroke="#799b92"/><rect x="'+l+'" y="'+Y(level)+'" width="'+(r-l-2)+'" height="'+(level-bottom-2)+'" fill="'+color+'" opacity=".54"/><path d="M'+l+' '+Y(level)+'H'+(r-2)+'" stroke="'+color+'" stroke-width="1.6"/></g>';
   const roller=(x,h,r,dir)=>'<g data-coat-guide="'+x+'"><circle cx="'+x+'" cy="'+Y(h)+'" r="'+r+'" fill="url(#coat-metal)" stroke="#a8c4c4" stroke-width=".65"/><g class="coat-rot'+(dir>0?' rev':'')+'" style="animation-duration:'+(r*.21).toFixed(2)+'s"><circle cx="'+x+'" cy="'+Y(h)+'" r="'+(r*.79)+'" fill="none" stroke="#637f87" stroke-dasharray="5 4"/><path d="M'+x+' '+(Y(h)-r*.36)+'v'+(-r*.42)+'" stroke="#e4f6ef" opacity=".64"/></g><circle cx="'+x+'" cy="'+Y(h)+'" r="'+(r*.24)+'" fill="#35545b" stroke="#a9c3c4" stroke-width=".6"/></g>';
   let s='<defs><linearGradient id="coat-metal" x2="0" y2="1"><stop stop-color="#b8d1d0"/><stop offset=".46" stop-color="#789ca3"/><stop offset="1" stop-color="#394f59"/></linearGradient><marker id="coat-air-tip" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3L0 6" fill="#efb876"/></marker></defs>';
-  s+='<rect x="688" y="33" width="144" height="123" rx="5" fill="#39565080" stroke="#93a9a6"/><path d="M689 106H838" stroke="#708a83" stroke-width="1" stroke-dasharray="5 3"/><g class="dryer-side-feet" fill="#607f7c" stroke="#8eaba5" stroke-width="0.8"><path d="M691 155h7v23h-7z M821 155h7v23h-7z"/><path d="M686 178h17v4h-17z M816 178h17v4h-17z"/><path d="M684 183h151" fill="none" opacity=".65"/></g>';
-  s+=txt(620,25,'1차 코팅 · 실리콘',amber,13)+txt(771,25,'2층 건조기',undefined,13)+txt(920,25,'2차 코팅 · 방담액',cyan,13)+txt(1152,25,'롤 권취',undefined,13);
-  s+=txt(937,73,'반대 면이 아래로', '#bfd3cf',9)+txt(750,161,'아랫층 · 열풍 건조','#e9c899',9)+txt(1004,152,'방향 전환 롤','#d7e9e3',9)+txt(731,45,'윗층 · 열풍 건조','#e9c899',8)+txt(930,48,'권취로 가는 상부 이송','#d7e9e3',9);
+  s+='<rect x="688" y="33" width="144" height="123" rx="5" fill="#39565080" stroke="#93a9a6"/><path d="M689 106H832" stroke="#708a83" stroke-width="1" stroke-dasharray="5 3"/><g class="dryer-side-feet" fill="#607f7c" stroke="#8eaba5" stroke-width="0.8"><path d="M691 155h7v23h-7z M821 155h7v23h-7z"/><path d="M686 178h17v4h-17z M816 178h17v4h-17z"/><path d="M684 183h151" fill="none" opacity=".65"/></g>';
+  s+=txt(620,25,'1차 코팅 · 실리콘',amber,14)+txt(760,25,'2층 건조기',undefined,14)+txt(920,25,'2차 코팅 · 방담액',cyan,14)+txt(1152,25,'롤 권취',undefined,14);
+  s+=txt(937,73,'반대 면이 아래로','#bfd3cf',11)+txt(760,170,'아랫층 · 열풍 건조','#e9c899',11)+txt(1004,152,'방향 전환 롤','#d7e9e3',11)+txt(732,46,'윗층 · 열풍 건조','#e9c899',10.5)+txt(930,47,'권취로 가는 상부 이송','#d7e9e3',11);
   s+=tank(598,600,644,20,43,35.55,amber)+tank(896,898,944,20+up,43+up,35.55+up,cyan);
   for(const x of [721,746,772,797,822]){
    s+='<path d="M'+x+' 150v-15" stroke="#efb876" opacity=".75" marker-end="url(#coat-air-tip)"/>';
@@ -2192,19 +2385,41 @@ if(!top){
   if(location.hash!==('#'+id))history.pushState(null,'','#'+id);
   moveTo(target,target.querySelector('h3'));
  }
- for(const link of document.querySelectorAll('.detail-nav a,.overview-return,.intro-jump')){
+ for(const link of document.querySelectorAll('.detail-nav a,.overview-return,.intro-jump,.foot-cup-link,.station-cup,.page-end a,.line-meta a,#chapter-rail a')){
   link.addEventListener('click',e=>{
    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
-   if(link.hash==='#line-overview'){
+   if(link.hash==='#top'){
+    e.preventDefault();
+    if(location.hash!=='#top')history.pushState(null,'','#top');
+    moveTo(document.getElementById('top'),document.getElementById('top'));
+   }else if(link.hash==='#line-overview'){
     e.preventDefault();
     if(location.hash!=='#line-overview')history.pushState(null,'','#line-overview');
     moveTo(document.getElementById('line-overview'),document.getElementById('line-title'));
+   }else if(link.hash==='#station-08'){
+    e.preventDefault();
+    if(location.hash!=='#station-08')history.pushState(null,'','#station-08');
+    const sec8=document.getElementById('station-08'),h8=document.getElementById('stage-title-08');
+    if(h8)h8.setAttribute('tabindex','-1');
+    moveTo(sec8,h8||sec8);
    }else{
     const target=stages.find(section=>'#'+section.id===link.hash);
     if(target){e.preventDefault();go(indexOfStage(target));}
    }
   });
  }
+ const factoryReadout=document.getElementById('factory-readout');
+ const defaultReadout='설비에 마우스를 올리면 공정 요약이 표시됩니다.';
+ function showReadout(idx){
+  if(!factoryReadout)return;
+  if(idx===null||idx===undefined||!cards[idx]){factoryReadout.textContent=defaultReadout;return;}
+  const num=String(idx+1).padStart(2,'0'), name=labels[idx], desc=cards[idx].dataset.desc||'';
+  factoryReadout.innerHTML='<strong>'+num+' '+name+'</strong>'+desc;
+ }
+ svg.addEventListener('pointerover',e=>{const g=e.target.closest('[data-stage]');if(g)showReadout(Number(g.dataset.stage));});
+ svg.addEventListener('pointerleave',()=>showReadout(null));
+ svg.addEventListener('focusin',e=>{const g=e.target.closest('[data-stage]');if(g)showReadout(Number(g.dataset.stage));});
+ svg.addEventListener('focusout',e=>{if(!svg.contains(e.relatedTarget))showReadout(null);});
  svg.addEventListener('click',e=>{const g=e.target.closest('[data-stage]');if(g)cards[Number(g.dataset.stage)].click();});
  svg.addEventListener('keydown',e=>{const g=e.target.closest('[data-stage]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();cards[Number(g.dataset.stage)].click();}});
  cards.forEach((card,i)=>card.addEventListener('click',()=>go(i)));
@@ -2221,6 +2436,17 @@ if(!top){
  }
  const queueScroll=()=>{if(!scrollFrame)scrollFrame=requestAnimationFrame(syncScroll);};
  addEventListener('scroll',queueScroll,{passive:true});addEventListener('resize',queueScroll);
+ function syncFromHash(){
+  const h=location.hash;
+  if(!h||h==='#top'){moveTo(document.getElementById('top'),document.getElementById('top'));return;}
+  if(h==='#line-overview'){moveTo(document.getElementById('line-overview'),document.getElementById('line-title'));return;}
+  if(h==='#station-08'){const sec8=document.getElementById('station-08'),h8=document.getElementById('stage-title-08');if(h8)h8.setAttribute('tabindex','-1');moveTo(sec8,h8||sec8);return;}
+  const m=h.match(/^#station-0([1-7])$/);
+  if(m){const i=Number(m[1])-1,id=displayId(i),target=document.getElementById(id);if(target){pick(i===3?2:i===5?4:i);moveTo(target,target.querySelector('h3'));}return;}
+  const el=document.getElementById(h.slice(1));
+  if(el)moveTo(el,el.querySelector('h2,h3,h4')||el);
+ }
+ window.addEventListener('popstate',syncFromHash);
  const linked=location.hash.match(/^#station-0([1-7])$/);
  if(linked)requestAnimationFrame(()=>go(Number(linked[1])-1));
 })();
@@ -2233,9 +2459,13 @@ if(!top){
   const dot=document.createElementNS(ns,shape);if(shape==='circle')dot.setAttribute('r',r+(i%3)*.34);group.appendChild(dot);return dot;
  });
  const blend=document.getElementById('feed-ratio'), pellets=dots(get('ex-pellets'),36,2.2,'ellipse'), falling=dots(get('ex-drop'),8,2.7), traces=dots(get('ex-melt-traces'),24,1.3);
+ const tempInput=document.getElementById('ex-temp'), rpmInput=document.getElementById('ex-rpm');
+ const tempVal=document.getElementById('ex-temp-val'), rpmVal=document.getElementById('ex-rpm-val');
+ const meltStateEl=document.getElementById('ex-melt-state'), tempNoteEl=document.getElementById('ex-temp-note'), blendInline=document.getElementById('ex-blend-inline');
+ const meltFlowPath=svg.querySelector('.ex-melt-flow'), thermalWashes=[...svg.querySelectorAll('.ex-thermal-wash')], heaterLamps=[...svg.querySelectorAll('.ex-heater-lamp')];
  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
  const tau=Math.PI*2, clamp=(u)=>Math.max(0,Math.min(1,u));
- let visible=false, frame=0;
+ let visible=false, frame=0, simTime=0, lastTs=0, tempC=270, rpmMul=1;
  function screws(t){
   const pivot=[136.5,192.5], pitch=54, core=13.4, radius=33;
   const phase=-t*tau/1550;
@@ -2253,6 +2483,10 @@ if(!top){
  }
  function material(t){
   const r=Number(blend.value)/100, tone=i=>((i*37)%100)/100<r?'#9de0ad':'#edf6e2';
+  const heatFactor=clamp((tempC-220)/80);
+  const meltStart=410-heatFactor*190, meltSpan=360-heatFactor*95;
+  const meltHue=tempC>285?'#ff9860':'#ffd094';
+  const traceA=tempC>285?'#ffd49b':'#fff4c6', traceB=tempC>285?'#ff9457':'#ffc07a';
   const attr=(node,x,y,opacity,color)=>{
    node.setAttribute('cx',x.toFixed(1));node.setAttribute('cy',y.toFixed(1));
    node.setAttribute('opacity',opacity.toFixed(2));if(node.getAttribute('fill')!==color)node.setAttribute('fill',color);
@@ -2263,35 +2497,76 @@ if(!top){
   });
   pellets.forEach((dot,i)=>{
    const u=(t/2510+i/36)%1,x=164+u*465;
-   const melt=clamp((x-290)/325), lane=i%2?203:127;
+   const melt=clamp((x-meltStart)/meltSpan), lane=i%2?203:127;
    const squeeze=clamp((x-285)/78)*(1-clamp((x-475)/100));
    const between=i%3!==0;
    const y=lane+(between?(165-lane)*squeeze:0)+Math.sin(i*1.72+t/270)*(between?10-6*squeeze:12);
    const radius=3.8-melt*2.3+(i%3)*.29;
    dot.setAttribute('rx',(radius*(1+squeeze*(between?1.4:.62))).toFixed(2));
    dot.setAttribute('ry',(radius*(1-squeeze*(between?.68:.39))).toFixed(2));
-   attr(dot,x,y,.94*(1-melt),melt>.20?'#ffd094':tone(i));
+   const minOpacity=tempC<245?.35:0;
+   attr(dot,x,y,Math.max(minOpacity,.94*(1-melt)),melt>.20?meltHue:tone(i));
   });
   traces.forEach((dot,i)=>{
    const u=(t/3040+i/24)%1, x=410+u*498;
    const lane=i%3, edge=clamp((x-810)/71), initial=[114,164,215][lane];
    const y=initial*(1-edge)+[154,164,178][lane]*edge+Math.sin(i*1.7+t/390)*1.85;
-   attr(dot,x,y,clamp((x-410)/130)*.85,i%2?'#fff4c6':'#ffc07a');
+   const traceVis=clamp((x-410)/130)*(.35+.55*heatFactor);
+   attr(dot,x,y,traceVis,i%2?traceA:traceB);
   });
+ }
+ function syncExtruderUI(){
+  tempC=tempInput?Number(tempInput.value):270;
+  rpmMul=rpmInput?Number(rpmInput.value):1;
+  if(tempVal)tempVal.value=tempC+'°C';
+  if(rpmVal)rpmVal.value=rpmMul.toFixed(1)+'×';
+  if(meltFlowPath)meltFlowPath.style.animationDuration=(1.25/rpmMul).toFixed(2)+'s';
+  const heatNorm=clamp((tempC-220)/80);
+  const lampColor=tempC<250?'#d9a574':tempC>285?'#ff8652':'#ffd08c';
+  heaterLamps.forEach(l=>l.setAttribute('stroke',lampColor));
+  thermalWashes.forEach(w=>w.style.filter='brightness('+(0.62+heatNorm*0.62).toFixed(2)+')');
+  if(meltStateEl&&tempNoteEl){
+   if(tempC<250){
+    meltStateEl.textContent='용융 부족';meltStateEl.dataset.state='cool';
+    tempNoteEl.textContent='온도가 낮아 알갱이가 완전히 녹지 않은 채 출구로 밀립니다.';
+   }else if(tempC>285){
+    meltStateEl.textContent='과열 주의';meltStateEl.dataset.state='warn';
+    tempNoteEl.textContent='점도가 지나치게 낮아지고 황변·열화 위험이 커집니다.';
+   }else{
+    meltStateEl.textContent='적정 용융';meltStateEl.dataset.state='ok';
+    tempNoteEl.textContent='PET가 고르게 녹아 일정한 점도로 T-DIE에 도착합니다.';
+   }
+  }
+  if(!frame)material(simTime);
  }
  function draw(t){screws(t);material(t);}
  function playing(){return visible&&!document.hidden&&!reduce.matches;}
- function tick(t){frame=0;if(playing()){draw(t);frame=requestAnimationFrame(tick);}}
+ function tick(now){
+  frame=0;
+  if(!playing()){lastTs=0;return;}
+  if(lastTs)simTime+=Math.min(60,now-lastTs)*rpmMul;
+  lastTs=now;
+  draw(simTime);
+  frame=requestAnimationFrame(tick);
+ }
  function sync(){
   svg.classList.toggle('is-running',playing());
-  if(playing()&&!frame)frame=requestAnimationFrame(tick);
-  else if(!playing()&&frame){cancelAnimationFrame(frame);frame=0;}
+  if(playing()&&!frame){lastTs=0;frame=requestAnimationFrame(tick);}
+  else if(!playing()&&frame){cancelAnimationFrame(frame);frame=0;lastTs=0;}
  }
- blend.addEventListener('input',()=>{if(!frame)material(0);});
+ const blendBadge=document.getElementById('ex-blend-status');
+ function syncBlendBadge(){
+  const rPct=Math.round(Number(blend.value)),vPct=100-rPct;
+  if(blendBadge)blendBadge.innerHTML='1단계 원료 배합 연동 · 신재 <strong>'+vPct+'%</strong> · 재생 <strong class="blend-recycled">'+rPct+'%</strong>';
+  if(blendInline)blendInline.innerHTML='신재 '+vPct+' · 재생 <span class="ex-recycled">'+rPct+'%</span>';
+ }
+ blend.addEventListener('input',()=>{syncBlendBadge();if(!frame)material(simTime);});
+ if(tempInput)tempInput.addEventListener('input',syncExtruderUI);
+ if(rpmInput)rpmInput.addEventListener('input',syncExtruderUI);
  reduce.addEventListener('change',sync);
  document.addEventListener('visibilitychange',sync);
  new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{rootMargin:'40px 0px'}).observe(svg);
- draw(0);
+ syncBlendBadge();syncExtruderUI();draw(0);
 })();
 </script><script>
 (()=>{
@@ -2313,17 +2588,24 @@ if(!top){
  const clamp=n=>Math.max(0,Math.min(1,n)), span=(p,a,b)=>clamp((p-a)/(b-a)), smooth=n=>n*n*(3-2*n), e=(p,a,b)=>smooth(span(p,a,b));
  const op=(id,n)=>{$(id).style.opacity=n<=.001?'0':n>=.999?'1':n.toFixed(3);};
  const attr=(id,key,n)=>$(id).setAttribute(key,n);
- let p=0,frame=0,running=false,userActed=false,autoStarted=false,onscreen=false,last=0,segmentStart=0,segmentEnd=1,elapsed=0,duration=11000,beat=-1,canvasKey='';
+ let p=0,frame=0,running=false,userActed=false,autoStarted=false,onscreen=false,last=0,segmentStart=0,segmentEnd=1,elapsed=0,duration=11000,beat=-1,canvasKey='',cupUserTurn=0,cupDragX=null;
+ const ratioEl=document.getElementById('feed-ratio');
  function paintProduct(turn,lift,light){
   const box=product.getBoundingClientRect(), dpr=Math.min(devicePixelRatio||1,2), w=box.width,h=box.height;
   if(!w||!h)return;
-  const key=[w,h,dpr,turn.toFixed(2),lift.toFixed(3),light.toFixed(3)].join(':');if(canvasKey===key)return;canvasKey=key;
+  const haze=ratioEl?Number(ratioEl.value)/100:0.2;
+  const finalTurn=turn+cupUserTurn;
+  const key=[w,h,dpr,finalTurn.toFixed(3),lift.toFixed(3),light.toFixed(3),haze.toFixed(2)].join(':');if(canvasKey===key)return;canvasKey=key;
   const a=Math.round(w*dpr),b=Math.round(h*dpr);
   if(product.width!==a)product.width=a;if(product.height!==b)product.height=b;
   const m=art.getScreenCTM(), pin=m?new DOMPoint(711,260).matrixTransform(m):{x:box.left+w*.73,y:box.top+h*.65};
   const seed=m?Math.hypot(m.a,m.b)*.27*351/Math.min(w,h):.24, blend=(a,b)=>a+(b-a)*lift;
-  paintPetCup(ctx,w,h,dpr,turn,true,{x:blend(pin.x-box.left,w*(compact.matches?.5:.69)),y:blend(pin.y-box.top,h*.46)-h*.08*Math.sin(Math.PI*lift),scale:blend(seed,1),light});
+  paintPetCup(ctx,w,h,dpr,finalTurn,true,{x:blend(pin.x-box.left,w*(compact.matches?.5:.69)),y:blend(pin.y-box.top,h*.46)-h*.08*Math.sin(Math.PI*lift),scale:blend(seed,1),light,haze});
  }
+ product.addEventListener('pointerdown',e=>{if(sec.dataset.final!=='true')return;cupDragX=e.clientX;product.setPointerCapture(e.pointerId);});
+ product.addEventListener('pointermove',e=>{if(cupDragX===null)return;cupUserTurn+=(e.clientX-cupDragX)*.015;cupDragX=e.clientX;render(p);});
+ for(const evt of ['pointerup','pointercancel','lostpointercapture'])product.addEventListener(evt,()=>{cupDragX=null;});
+ if(ratioEl)ratioEl.addEventListener('input',()=>{if(p>.84){canvasKey='';render(p);}});
  function render(q){
   p=clamp(q);
   const cutIn=e(p,.438,.49), done=e(p,.855,.953), lift=e(p,.844,.981), enter=e(p,.116,.255), rollMove=e(p,.103,.255), feed=e(p,.305,.447), press=e(p,.486,.55)-e(p,.592,.655);
@@ -2332,14 +2614,13 @@ if(!top){
   const openingFocus=e(p,.103,.29), wideFocus=[209-124*openingFocus,43+32*openingFocus,415+270*openingFocus,335-35*openingFocus];
   const focus=compact.matches?(cutIn>.5?[177+91*e(p,.69,.82),67,525,308]:wideFocus):[0,0,880,400];
   attr('form-machine','viewBox',focus.join(' '));
-  op('fm-legacy',0);op('fm-floor-machine',enter*wide);
+  op('fm-floor-machine',enter*wide);
   op('fm-line-bed',enter);op('fm-roll-shift',wide);op('fm-unwind-front',wide*e(p,.15,.255));
   attr('fm-roll-shift','transform','translate('+rollX+' '+rollY+') scale('+sx+' '+sy+')');
   attr('fm-hub','transform','rotate('+270*feed+' 0 0)');
   attr('fm-feed-limit','width',580*feed);
   op('fm-film-group',wide);attr('fm-travel','stroke-dashoffset',-152*feed);
   op('fm-heat',.24+.76*feed); sec.dataset.handoff=p<.103?'wound':p<.255?'transfer':p<.305?'mounted':p<.447?'unwinding':'forming';op('fm-mold',enter*wide);
-  for(const k of ['fm-drawn-cups','fm-stack','fm-hero-cup'])op(k,0);
   op('fm-closeup',cutIn*(1-done));op('form-studio',done);op('form-final-copy',e(p,.911,.969));const isFinal=p>=.922;sec.dataset.final=String(isFinal);$("form-final-copy").setAttribute("aria-hidden",String(!isFinal||!matchMedia("(min-width:960px)").matches));op('form-product',e(p,.844,.869));op('fm-top-stack-cup',1-e(p,.845,.868));op('form-wipe',wash);
   const shift=11.5*press;
   attr('fm-press-head','transform','translate(0 '+shift.toFixed(2)+')');attr('fm-lower-close','transform','translate(0 '+(-55*press).toFixed(2)+')');
@@ -2355,7 +2636,7 @@ if(!top){
   if(lift>.0001)paintProduct(.18+lift*.23,lift,e(p,.858,.985));
   $('form-meter').style.transform='scaleX('+p+')';
   const scene=p<.305?0:p<.842?1:2;
-  const n=p<.103?0:p<.255?5:p<.305?6:p<.46?1:p<.675?2:p<.88?3:4;
+  const n=p<.103?0:p<.255?5:p<.305?6:p<.46?1:p<.675?2:p<.922?3:4;
   if(n!==beat){
    beat=n;const title=$('form-phase');if(n===4)title.replaceChildren(...Array.from($('form-final-copy').querySelectorAll('.end-row'),row=>row.cloneNode(true)));else title.textContent=beatCopy[n][0];$('form-copy').textContent=beatCopy[n][1];
    buttonSteps.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===scene)));
@@ -2437,20 +2718,6 @@ before('#fm-mold-glint',
  '<path d="M326 117v189m317-188v181" stroke="#203941" stroke-width="7"/>'+
  '<path d="M329 119v185m317-183v176" stroke="#6f9696" stroke-width="1.35"/>'
 );
-inside('fm-unwind-bed',
- box(80,319,139,10,31,'fm-blue')+
- '<path d="M108 317l-1-116 8-8v122m64 16l13-96 6-3-6 103" fill="none" stroke="#789398" stroke-width="4"/>'+
- '<ellipse cx="197" cy="237" rx="10" ry="7" fill="#526f76" stroke="#a6c3c5"/><ellipse cx="197" cy="237" rx="4" ry="3" fill="#263d47"/>'
-);
-inside('fm-line-bed',
- box(313,269,381,25,46,'fm-blue')+
- box(294,160,136,30,29)+
- '<path d="M318 184h134m-134 6h134m-134 6h134" stroke="#445f63" stroke-width="1"/>'+
- '<path d="M322 208h121" stroke="#ffbd79" stroke-width="2.5" opacity=".7"/>'+
- '<path d="M317 249h476" stroke="#6e9690" stroke-width="3"/>'+
- '<path d="M744 290v45m51-34v39" stroke="#749690" stroke-width="8"/>'
-);
-after('#fm-film-group',chain(310,248,482,'fm-feed-rail'));
 before('#fm-takeout',
  '<g id="fm-discharge-detail">'+box(636,290,100,10,25,'fm-blue')+
  '<path d="M647 272v27m70-27v31" stroke="#7a9b98" stroke-width="5"/>'+
@@ -2508,7 +2775,7 @@ before('#fm-takeout',
  };
  const railFar=rail(-6,200),railNear=rail(56,200);
  let heater=box(306,209,150,-7,69,37,bd);
- heater+=line([[308,62,213],[448,62,213]],'#ffbf77',3);
+ heater+='<g id="fm-heat" style="opacity:.24">'+line([[308,62,213],[448,62,213]],'#ffbf77',3.4)+line([[312,62,210],[444,62,210]],'#ff9e4a',1.8)+'</g>';
  for(const h of [220,227,234])heater+=line([[312,62.2,h],[445,62.2,h]],'#435e66',1.1);
  for(const x of [313,443])heater+=c(x,62.4,241,2,'#cfdee0','#648289');
  heater+=line([[315,-9,195],[315,-9,209]],'#8da7a5',4)+line([[452,63,192],[452,63,209]],'#90a7a7',5);
@@ -2518,7 +2785,7 @@ before('#fm-takeout',
  let upper=box(525,223,126,-4,63,20,bd)+line([[548,26,242],[548,26,266]],'#9db5ba',6)+line([[624,26,242],[624,26,266]],'#bdd1d0',6);
  let out=box(682,167,106,-6,66,10,tall);
  for(const x of [690,706,722,738,754,770,782])out+=line([[x,-4,177],[x,57,177]],'#9ab7ae',2);
- $('fm-floor-machine').innerHTML=floor+chassis+far+railFar+pressWalls+out+'<g id="fm-unwind-bed"></g><g id="fm-line-bed"></g><g id="fm-mold">'+upper+'</g><g id="fm-heat"></g>';
+ $('fm-floor-machine').innerHTML=floor+chassis+far+railFar+pressWalls+out+'<g id="fm-unwind-bed"></g><g id="fm-line-bed"></g><g id="fm-mold">'+upper+'</g>';
  $('fm-unwind-front').innerHTML=near+railNear+heater;
  // Rigid projection and a common external tangent between the wound roll and the guide.
  const roll=[148,145,40.8,35.84], guide=[263,195,7];
@@ -2532,7 +2799,6 @@ before('#fm-takeout',
  $('fm-film-full').setAttribute('d','M'+pts(e0).replaceAll(' ','L')+'L'+pts(e1.reverse()).replaceAll(' ','L')+'Z');
  const travels=[18,37].map(z=>'M'+pts(route.map(([x,h])=>[x,z,h])).replaceAll(' ','L'));
  $('fm-travel').setAttribute('d',travels.join(''));
- document.getElementById('fm-feed-rail')?.remove(); document.querySelectorAll('#fm-mold').forEach((e,i)=>{if(i)e.remove();});
  const hmi=$('fm-discharge-detail');
  if(hmi)hmi.insertAdjacentHTML('beforeend','<path d="M687 220v73m-5 2h13" stroke="#638088" fill="none" stroke-width="4"/>');
  window.petWideGeometry={roll,guide,R,route,supports,base,angle:t,tangentResidual:equation(t)};
@@ -2591,7 +2857,8 @@ before('#fm-takeout',
  }
  function paintRig(){
    const outR=r*scale;
-   get('rig').innerHTML=post(62,1.03)+post(348,1.03)+shell(62,27,false)+shell(348,outR,true)+post(62,-.11)+post(348,-.11)+hub(62)+hub(348);
+   get('rig').innerHTML=post(62,1.03)+post(348,1.03)+shell(62,27,false)+shell(348,outR,true);
+   get('rig-front').innerHTML=post(62,-.11)+post(348,-.11)+hub(62)+hub(348);
    marks=[...diagram.querySelectorAll('[data-tens-rotor]')];paintMotion(0);
  }
  function pathOf(points,close=false){return points.length?'M'+points.map(point).join(' L')+(close?'Z':''):'';}
@@ -2643,7 +2910,7 @@ before('#fm-takeout',
    clear.setAttribute('d',clearance>.045?pathOf([p(lowestX,y(lowest)+3,near),p(lowestX,fy-1,near)]):'');
    const hi=H>=52, state=touch?'contact':hi?'high':clearance<.17?'low':'normal';
    sag.textContent=mm(lowest);gap.textContent=mm(clearance);
-   const text=state==='contact'?'바닥 접촉 · 지나가는 시트가 긁힐 수 있어요.':state==='low'?'시트가 처져 바닥 여유가 줄었어요.':hi?'강하게 감을수록 지관에 걸리는 압력이 커져요.':'시트가 바닥에 닿지 않고 지나갑니다.';
+   const text=state==='contact'?'바닥 접촉 · 지나가는 시트가 긁힐 수 있습니다.':state==='low'?'시트가 처져 바닥 여유가 줄었습니다.':hi?'강하게 감을수록 지관에 걸리는 압력이 커집니다.':'시트가 바닥에 닿지 않고 지나갑니다.';
    if(lab.dataset.state!==state){lab.dataset.state=state;outcome.textContent=text;}
  }
  function settle(){for(let i=0;i<2160;i++)step();draw();}
@@ -2730,6 +2997,7 @@ before('#fm-takeout',
    gapMark.setAttribute('d','M '+f(lx+13)+' '+f(nipBottom-gp)+' h8 M '+f(lx+17)+' '+f(nipBottom-gp)+' V '+f(nipBottom)+' M '+f(lx+13)+' '+f(nipBottom)+' h8');
    get('cd-check-out').setAttribute('y',f(end-12.5));
    gap.value=g.toFixed(2)+' mm';out.value=t.toFixed(2)+' mm';
+   const speedVal=get('cd-speed-val');if(speedVal)speedVal.value=(feed/t).toFixed(2)+'×';
    slider.setAttribute('aria-valuetext',g.toFixed(2)+' 밀리미터');
    svg.dataset.thicknessMm=t.toFixed(2);svg.dataset.gapMm=g.toFixed(2);
    // Constant width and volume flow: inlet thickness × speed = outlet thickness × speed.
@@ -2781,5 +3049,99 @@ before('#fm-takeout',
  },{passive:true});
  for(const event of ['keydown','pointerdown','touchstart','pagehide'])window.addEventListener(event,cancel,{passive:true});
  desktop.addEventListener('change',cancel);
+})();
+</script><script>
+(() => {
+ // 1. Top chapter rail visibility, active chapter tracking & hairline scroll progress
+ const rail=document.getElementById('chapter-rail'), bar=document.getElementById('rail-progress');
+ const railLinks=[...document.querySelectorAll('#chapter-rail a[data-rail]')];
+ const trackSections=[
+  ['overview',document.getElementById('line-overview')],
+  ['station-01',document.getElementById('station-01')],
+  ['station-02',document.getElementById('station-02')],
+  ['station-03',document.getElementById('station-03')],
+  ['station-05',document.getElementById('station-05')],
+  ['station-07',document.getElementById('station-07')],
+  ['station-08',document.getElementById('station-08')],
+ ].filter(([,el])=>el);
+ let railRaf=0, activeRail='';
+ function updateRail(){
+  railRaf=0;
+  const docH=Math.max(1,document.documentElement.scrollHeight-window.innerHeight);
+  if(bar)bar.style.transform='scaleX('+Math.max(0,Math.min(1,window.scrollY/docH)).toFixed(4)+')';
+  const show=window.scrollY>window.innerHeight*0.62;
+  if(rail)rail.classList.toggle('is-visible',show);
+  const anchorY=Math.min(window.innerHeight*0.38,260);
+  let cur=trackSections[0]?.[0]||'';
+  for(const [id,el] of trackSections){
+   if(el.getBoundingClientRect().top<=anchorY)cur=id;
+  }
+  if(cur!==activeRail){
+   activeRail=cur;
+   for(const a of railLinks){
+    if(a.dataset.rail===cur)a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
+   }
+  }
+ }
+ const queueRail=()=>{if(!railRaf)railRaf=requestAnimationFrame(updateRail);};
+ window.addEventListener('scroll',queueRail,{passive:true});
+ window.addEventListener('resize',queueRail,{passive:true});
+ updateRail();
+
+ // 2. Stage 5-6 interactive surface-coating lab synced with #coat-cutaway
+ const btnSili=document.getElementById('toggle-silicone'), btnAnti=document.getElementById('toggle-antifog');
+ let siliOn=true, antiOn=true;
+ function syncCoatLab(){
+  const coatSvg=document.getElementById('coat-cutaway');
+  if(btnSili){
+   btnSili.setAttribute('aria-pressed',String(siliOn));
+   btnSili.querySelector('.ct-state').textContent=siliOn?'ON':'OFF';
+   const d=document.getElementById('desc-silicone');
+   d.textContent=siliOn?'미끄럼층이 형성되어 포갠 컵이 한 장씩 매끄럽게 분리됩니다.':'마찰이 커져 포갠 컵끼리 밀착되고 여러 장이 함께 딸려 나옵니다.';
+   d.dataset.warn=String(!siliOn);
+   const upper=document.getElementById('cs-upper-cup'), film=document.getElementById('cs-sili-film'), arrow=document.getElementById('cs-sili-arrow'), stick=document.getElementById('cs-sili-stick');
+   if(upper)upper.setAttribute('transform',siliOn?'translate(0 -10)':'translate(0 -3)');
+   if(film)film.setAttribute('opacity',siliOn?'.9':'0');
+   if(arrow)arrow.setAttribute('opacity',siliOn?'1':'0');
+   if(stick)stick.setAttribute('opacity',siliOn?'0':'.95');
+   coatSvg?.querySelector('.coat-silicone-edge')?.classList.toggle('coat-off',!siliOn);
+  }
+  if(btnAnti){
+   btnAnti.setAttribute('aria-pressed',String(antiOn));
+   btnAnti.querySelector('.ct-state').textContent=antiOn?'ON':'OFF';
+   const d=document.getElementById('desc-antifog');
+   d.textContent=antiOn?'물방울이 얇은 수막으로 퍼져 아이스 음료가 선명하게 보입니다.':'안쪽 벽면에 미세 물방울이 맺혀 내용물이 뿌옇게 흐려집니다.';
+   d.dataset.warn=String(!antiOn);
+   const ice=document.getElementById('af-ice-group'), film=document.getElementById('af-film'), fog=document.getElementById('af-fog-drops');
+   if(ice){if(antiOn)ice.removeAttribute('filter');else ice.setAttribute('filter','url(#af-blur)');}
+   if(film)film.setAttribute('opacity',antiOn?'.82':'0');
+   if(fog)fog.setAttribute('opacity',antiOn?'0':'1');
+   coatSvg?.querySelector('.coat-antifog-edge')?.classList.toggle('coat-off',!antiOn);
+  }
+  syncCupSpecs();
+ }
+ btnSili?.addEventListener('click',()=>{siliOn=!siliOn;syncCoatLab();});
+ btnAnti?.addEventListener('click',()=>{antiOn=!antiOn;syncCoatLab();});
+
+ // 3. Stage 8 live technical datasheet synced with all user controls (Stages 1-7)
+ const specTargets=[document.getElementById('cup-spec-desktop'),document.getElementById('cup-spec-mobile')].filter(Boolean);
+ const feedInput=document.getElementById('feed-ratio'), tempInput=document.getElementById('ex-temp'), nipInput=document.getElementById('nip-gap'), tensInput=document.getElementById('tens-input');
+ function syncCupSpecs(){
+  const rec=feedInput?Math.round(Number(feedInput.value)):20, vir=100-rec;
+  const temp=tempInput?Number(tempInput.value):270;
+  const thick=nipInput?Number(nipInput.value).toFixed(2):'0.70';
+  const coatText=siliOn&&antiOn?'양면 (실리콘·방담)':siliOn?'외면 실리콘만':antiOn?'내면 방담만':'무코팅';
+  const tens=tensInput?Math.round(Number(tensInput.value)):24;
+  const markup=
+   '<div><dt>원료 배합</dt><dd>신재 '+vir+' · 재생 '+rec+'%</dd></div>'+
+   '<div><dt>압출 온도</dt><dd>'+temp+'°C</dd></div>'+
+   '<div><dt>시트 두께</dt><dd>'+thick+' mm</dd></div>'+
+   '<div><dt>표면 코팅</dt><dd>'+coatText+'</dd></div>'+
+   '<div><dt>권취 장력</dt><dd>'+tens+' N</dd></div>';
+  for(const dl of specTargets)dl.innerHTML=markup;
+ }
+ for(const el of [feedInput,tempInput,nipInput,tensInput])el?.addEventListener('input',syncCupSpecs);
+ syncCoatLab();
 })();
 </script></body></html>
